@@ -1,0 +1,1701 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Астро-таро на каждый день — Таро, Натальная карта, Гороскоп онлайн</title>
+<meta name="description" content="Ежедневные расклады Таро онлайн, построение натальной карты по дате рождения, индивидуальный гороскоп. Узнайте, что говорят звёзды о вашей судьбе, любви и карьере.">
+<meta name="keywords" content="таро онлайн, расклад таро, натальная карта, гороскоп, астрология, гадание таро, карта звёзд, прогноз, эзотерика, самопознание, асцендент, знаки зодиака">
+<meta name="author" content="Астро-таро на каждый день">
+<meta name="robots" content="index, follow">
+<meta name="language" content="Russian">
+<meta name="revisit-after" content="7 days">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Астро-таро на каждый день — Таро, Натальная карта, Гороскоп онлайн">
+<meta property="og:description" content="Ежедневные расклады Таро, натальная карта по дате рождения, индивидуальный гороскоп. Древняя мудрость в современной эстетике.">
+<meta property="og:url" content="https://astro-taro.ru/">
+<meta property="og:site_name" content="Астро-таро на каждый день">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Астро-таро на каждый день — Таро, Натальная карта, Гороскоп онлайн">
+<meta name="twitter:description" content="Ежедневные расклады Таро, натальная карта, индивидуальный гороскоп. Узнайте, что говорят звёзды.">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><circle cx='20' cy='20' r='18' stroke='%23d4af37' stroke-width='1' fill='none'/><path d='M20 4 C24 14, 30 18, 36 20 C30 22, 24 26, 20 36 C16 26, 10 22, 4 20 C10 18, 16 14, 20 4Z' stroke='%23d4af37' stroke-width='1' fill='none'/><circle cx='20' cy='20' r='3' fill='%23d4af37'/></svg>">
+<meta name="theme-color" content="#0a0118">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Астро-таро на каждый день",
+  "alternateName": ["Астро-таро", "Таро онлайн", "Астрология онлайн"],
+  "url": "https://astro-taro.ru/",
+  "description": "Ежедневные расклады Таро, натальная карта, индивидуальный гороскоп",
+  "inLanguage": "ru-RU"
+}
+</script>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.0.15/index.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.16/index.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0118;--bg2:#0f051d;--amethyst:#9d4edd;--amethyst-light:#c77dff;
+  --gold:#d4af37;--gold-light:#f0d77e;--text:#e6e0f0;--text-dim:#9a8fb8;
+  --velvet:#1a0a2e;--glass:rgba(15,5,29,0.6);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:400;letter-spacing:.02em}
+
+#starfield{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.nebula{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(157,78,221,.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(199,125,255,.08) 0%, transparent 40%),
+    radial-gradient(ellipse at 60% 80%, rgba(212,175,55,.05) 0%, transparent 45%);
+}
+
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:1.2rem 3rem;display:flex;justify-content:space-between;align-items:center;
+  background:rgba(10,1,24,.4);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(157,78,221,.15);transition:all .4s ease;
+}
+nav.scrolled{background:rgba(10,1,24,.85);padding:.8rem 3rem}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.logo-icon{width:40px;height:40px}
+.logo-icon svg{width:100%;height:100%}
+.logo-text{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--gold);letter-spacing:.15em}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{
+  color:var(--text-dim);text-decoration:none;font-size:.85rem;letter-spacing:.1em;
+  text-transform:uppercase;position:relative;padding:.3rem 0;transition:color .3s;
+}
+.nav-links a::after{
+  content:'';position:absolute;bottom:0;left:0;width:0;height:1px;
+  background:linear-gradient(90deg,var(--amethyst),var(--gold));transition:width .4s ease;
+}
+.nav-links a:hover{color:var(--text)}
+.nav-links a:hover::after{width:100%}
+
+section{position:relative;z-index:1;min-height:100vh;padding:8rem 3rem 4rem}
+.container{max-width:1200px;margin:0 auto}
+
+.hero{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:100vh;padding-top:0}
+.hero-subtitle{font-size:.9rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem;opacity:0;animation:fadeUp 1s ease .3s forwards}
+.hero-title{
+  font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,6vw,5rem);
+  line-height:1.15;margin-bottom:1.5rem;opacity:0;animation:fadeUp 1s ease .6s forwards;
+  background:linear-gradient(135deg,var(--text) 0%,var(--amethyst-light) 50%,var(--gold-light) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.hero-desc{font-size:1.1rem;color:var(--text-dim);max-width:600px;line-height:1.8;margin-bottom:3rem;opacity:0;animation:fadeUp 1s ease .9s forwards}
+.hero-buttons{display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:center;opacity:0;animation:fadeUp 1s ease 1.2s forwards}
+.btn{
+  padding:1rem 2.5rem;border:none;border-radius:50px;font-size:.9rem;
+  letter-spacing:.1em;text-transform:uppercase;font-family:'Inter',sans-serif;
+  transition:all .4s ease;position:relative;overflow:hidden;cursor:pointer;
+}
+.btn-primary{background:linear-gradient(135deg,var(--amethyst),#7b2cbf);color:#fff;box-shadow:0 0 30px rgba(157,78,221,.3)}
+.btn-primary:hover{box-shadow:0 0 50px rgba(157,78,221,.5);transform:translateY(-2px)}
+.btn-secondary{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.btn-secondary:hover{background:rgba(212,175,55,.1);box-shadow:0 0 30px rgba(212,175,55,.2)}
+
+.scroll-indicator{position:absolute;bottom:3rem;left:50%;transform:translateX(-50%);opacity:0;animation:fadeUp 1s ease 1.8s forwards}
+.scroll-indicator span{display:block;width:20px;height:32px;border:1.5px solid var(--gold);border-radius:10px;position:relative}
+.scroll-indicator span::after{content:'';width:3px;height:8px;background:var(--gold);border-radius:2px;position:absolute;top:6px;left:50%;transform:translateX(-50%);animation:scrollDot 2s ease infinite}
+
+.section-header{text-align:center;margin-bottom:4rem}
+.section-tag{
+  font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);
+  margin-bottom:1rem;display:flex;align-items:center;justify-content:center;gap:1rem;
+}
+.section-tag::before,.section-tag::after{content:'';width:40px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.section-tag::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.section-title{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:1rem}
+.section-desc{color:var(--text-dim);max-width:600px;margin:0 auto;line-height:1.7}
+
+.tarot-section{background:linear-gradient(180deg,transparent 0%,rgba(26,10,46,.3) 50%,transparent 100%)}
+.tarot-topics{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-bottom:3rem}
+.topic-orb{
+  width:120px;height:120px;border-radius:50%;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;cursor:pointer;transition:all .4s ease;
+  background:radial-gradient(circle,rgba(157,78,221,.15),transparent);
+  border:1px solid rgba(157,78,221,.2);position:relative;
+}
+.topic-orb::before{
+  content:'';position:absolute;inset:-2px;border-radius:50%;
+  background:conic-gradient(from 0deg,transparent,var(--amethyst),transparent);
+  opacity:0;transition:opacity .4s;animation:orbSpin 4s linear infinite;
+}
+.topic-orb:hover::before,.topic-orb.active::before{opacity:1}
+.topic-orb:hover,.topic-orb.active{transform:scale(1.1);border-color:var(--amethyst)}
+.topic-orb .orb-icon{font-size:1.8rem;margin-bottom:.3rem}
+.topic-orb .orb-label{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim)}
+
+.tarot-stage{
+  position:relative;width:100%;max-width:900px;height:420px;margin:0 auto 2rem;
+  perspective:1500px;
+}
+.tarot-card{
+  position:absolute;width:180px;height:300px;
+  transform-style:preserve-3d;
+  transition:transform 1.2s cubic-bezier(.4,0,.2,1), left 1s cubic-bezier(.4,0,.2,1), top 1s cubic-bezier(.4,0,.2,1);
+  cursor:pointer;left:50%;top:50%;margin-left:-90px;margin-top:-150px;
+}
+.tarot-card.flipped{transform:rotateY(180deg) !important}
+.tarot-card:hover:not(.flipped){filter:brightness(1.15)}
+.card-face{
+  position:absolute;inset:0;border-radius:12px;backface-visibility:hidden;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  overflow:hidden;
+}
+.card-back{
+  background:linear-gradient(135deg,#1a0a2e,#0f051d);
+  border:2px solid var(--gold);
+  box-shadow:0 10px 40px rgba(0,0,0,.5),0 0 20px rgba(212,175,55,.15),inset 0 0 40px rgba(157,78,221,.1);
+}
+.card-back-pattern{position:absolute;inset:10px;border:1px solid rgba(212,175,55,.3);border-radius:8px;display:flex;align-items:center;justify-content:center}
+.card-back-pattern svg{width:80%;height:80%;opacity:.6}
+.card-front{
+  transform:rotateY(180deg);
+  background:linear-gradient(180deg,#1a0a2e,#0a0118);
+  border:2px solid var(--amethyst);
+  box-shadow:0 10px 40px rgba(0,0,0,.5),0 0 30px rgba(157,78,221,.2);padding:1.2rem;
+}
+.card-front .card-numeral{font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:var(--gold);margin-bottom:.5rem}
+.card-front .card-illustration{
+  width:100%;height:160px;border-radius:6px;margin-bottom:.8rem;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,rgba(157,78,221,.2),rgba(212,175,55,.1));
+  border:1px solid rgba(157,78,221,.2);position:relative;overflow:hidden;
+}
+.card-front .card-name{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--gold);text-align:center}
+.card-front .card-keyword{font-size:.7rem;color:var(--text-dim);letter-spacing:.1em;text-transform:uppercase;margin-top:.3rem}
+.card-illustration svg{width:80%;height:80%}
+
+@keyframes shuffleLeft{
+  0%{transform:translate(0,0) rotate(0)}
+  25%{transform:translate(-80px,-20px) rotate(-15deg)}
+  50%{transform:translate(80px,20px) rotate(15deg)}
+  75%{transform:translate(-40px,-10px) rotate(-8deg)}
+  100%{transform:translate(0,0) rotate(0)}
+}
+@keyframes shuffleRight{
+  0%{transform:translate(0,0) rotate(0)}
+  25%{transform:translate(80px,20px) rotate(15deg)}
+  50%{transform:translate(-80px,-20px) rotate(-15deg)}
+  75%{transform:translate(40px,10px) rotate(8deg)}
+  100%{transform:translate(0,0) rotate(0)}
+}
+.tarot-card.shuffling-1{animation:shuffleLeft 1.2s ease-in-out}
+.tarot-card.shuffling-2{animation:shuffleRight 1.2s ease-in-out}
+.tarot-card.shuffling-3{animation:shuffleLeft 1.2s ease-in-out .15s}
+
+.tarot-controls{text-align:center;margin-top:1.5rem}
+
+.tarot-interpretation{
+  max-width:800px;margin:2rem auto 0;padding:2.5rem;border-radius:16px;
+  background:var(--glass);backdrop-filter:blur(10px);border:1px solid rgba(157,78,221,.15);
+  display:none;
+}
+.tarot-interpretation.visible{display:block;animation:fadeUp .6s ease}
+.tarot-interpretation h3{color:var(--gold);font-size:1.8rem;margin-bottom:1rem;text-align:center}
+.tarot-interpretation .cards-summary{display:flex;justify-content:center;gap:1rem;margin-bottom:2rem;flex-wrap:wrap}
+.tarot-interpretation .cards-summary .mini-card{
+  padding:.5rem 1rem;border-radius:20px;background:rgba(157,78,221,.1);
+  border:1px solid rgba(157,78,221,.3);font-size:.85rem;color:var(--amethyst-light);
+}
+.tarot-interpretation .reading-text{
+  color:var(--text-dim);line-height:1.9;
+  font-family:'Cormorant Garamond',serif;font-size:1.15rem;
+}
+.tarot-interpretation .reading-text p{margin-bottom:1rem}
+.tarot-interpretation .reading-text p:last-child{margin-bottom:0}
+
+.natal-section{background:linear-gradient(180deg,transparent,rgba(26,10,46,.2),transparent)}
+.natal-form{
+  max-width:600px;margin:0 auto 3rem;padding:2.5rem;border-radius:20px;
+  background:var(--glass);backdrop-filter:blur(15px);border:1px solid rgba(212,175,55,.15);
+}
+.form-row{display:flex;gap:1.5rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.form-group{flex:1;min-width:200px}
+.form-group label{display:block;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+.form-group input,.form-group select{
+  width:100%;padding:.8rem 1.2rem;background:rgba(15,5,29,.6);border:1px solid rgba(157,78,221,.2);
+  border-radius:8px;color:var(--text);font-family:'Inter',sans-serif;font-size:.9rem;
+  transition:border-color .3s;outline:none;
+}
+.form-group input:focus,.form-group select:focus{border-color:var(--amethyst)}
+.form-group select option{background:var(--bg2)}
+
+.city-input-wrapper{position:relative}
+.city-suggestions{
+  position:absolute;top:100%;left:0;right:0;z-index:100;
+  max-height:240px;overflow-y:auto;background:rgba(15,5,29,.95);
+  border:1px solid rgba(157,78,221,.3);border-radius:8px;margin-top:4px;
+  display:none;backdrop-filter:blur(15px);
+}
+.city-suggestions.visible{display:block}
+.city-suggestion{
+  padding:.7rem 1.2rem;cursor:pointer;transition:background .2s;
+  font-size:.9rem;border-bottom:1px solid rgba(157,78,221,.08);
+}
+.city-suggestion:hover,.city-suggestion.active{background:rgba(157,78,221,.15);color:var(--gold)}
+.city-suggestion:last-child{border-bottom:none}
+.city-suggestion .city-region{font-size:.75rem;color:var(--text-dim);margin-left:.5rem}
+
+.natal-chart-container{display:none;max-width:1100px;margin:0 auto}
+.natal-chart-container.visible{display:block;animation:fadeUp .8s ease}
+.chart-visual{display:flex;gap:2.5rem;align-items:flex-start;flex-wrap:wrap;justify-content:center}
+.chart-wheel-wrap{flex-shrink:0}
+.chart-wheel{width:480px;height:480px;position:relative}
+.chart-wheel svg{width:100%;height:100%}
+.chart-info{flex:1;min-width:320px;max-width:560px}
+.chart-info h3{color:var(--gold);font-size:1.8rem;margin-bottom:.5rem}
+.chart-info .chart-subtitle{color:var(--amethyst-light);font-size:.9rem;letter-spacing:.1em;margin-bottom:1.5rem}
+.planet-list{list-style:none;margin-bottom:2rem}
+.planet-item{display:flex;align-items:center;gap:1rem;padding:.7rem 0;border-bottom:1px solid rgba(157,78,221,.1)}
+.planet-symbol{
+  width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:rgba(157,78,221,.15);border:1px solid rgba(157,78,221,.3);font-size:1.1rem;
+}
+.planet-name{color:var(--text);font-size:.9rem;flex:1}
+.planet-position{color:var(--text-dim);font-size:.85rem}
+
+.interpretation-blocks{margin-top:2rem}
+.interp-block{
+  padding:1.5rem;border-radius:12px;margin-bottom:1rem;
+  background:rgba(26,10,46,.4);border:1px solid rgba(157,78,221,.12);
+  transition:all .3s;
+}
+.interp-block:hover{border-color:rgba(157,78,221,.3);background:rgba(26,10,46,.6)}
+.interp-block h4{color:var(--gold);font-size:1.25rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.7rem}
+.interp-block h4 .block-icon{font-size:1.3rem}
+.interp-block .block-subtitle{color:var(--amethyst-light);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.8rem}
+.interp-block p{color:var(--text-dim);line-height:1.75;font-size:.95rem}
+
+.horoscope-result{
+  max-width:800px;margin:2rem auto 0;padding:3rem;border-radius:20px;
+  background:linear-gradient(135deg,rgba(26,10,46,.8),rgba(15,5,29,.9));
+  backdrop-filter:blur(15px);border:1px solid rgba(212,175,55,.2);
+  display:none;
+}
+.horoscope-result.visible{display:block;animation:fadeUp .8s ease}
+.horoscope-result h3{font-size:2rem;color:var(--gold);margin-bottom:.5rem;text-align:center}
+.horoscope-result .horoscope-sign{text-align:center;color:var(--amethyst-light);font-size:.9rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:2rem}
+.horoscope-block{margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(157,78,221,.1)}
+.horoscope-block:last-child{border-bottom:none}
+.horoscope-block h4{color:var(--amethyst-light);font-size:1.2rem;margin-bottom:.8rem;display:flex;align-items:center;gap:.8rem}
+.horoscope-block p{color:var(--text-dim);line-height:1.8}
+
+footer{
+  position:relative;z-index:1;padding:4rem 3rem 2rem;
+  border-top:1px solid rgba(212,175,55,.15);background:rgba(10,1,24,.8);
+}
+.footer-content{max-width:1200px;margin:0 auto;text-align:center}
+.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--gold);margin-bottom:1.5rem}
+.footer-links{display:flex;gap:2rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem}
+.footer-links a{color:var(--text-dim);text-decoration:none;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;transition:color .3s}
+.footer-links a:hover{color:var(--gold)}
+.disclaimer{
+  max-width:700px;margin:0 auto 2rem;padding:1.5rem;border-radius:12px;
+  background:rgba(157,78,221,.05);border:1px solid rgba(157,78,221,.1);
+  font-size:.8rem;color:var(--text-dim);line-height:1.7;
+}
+.copyright{font-size:.75rem;color:var(--text-dim);letter-spacing:.1em}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes scrollDot{0%,100%{opacity:1;transform:translate(-50%,0)}50%{opacity:0;transform:translate(-50%,12px)}}
+@keyframes orbSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:all .8s cubic-bezier(.4,0,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+.loading-screen{
+  position:fixed;inset:0;z-index:10000;background:var(--bg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  transition:opacity .8s ease;
+}
+.loading-screen.hidden{opacity:0;pointer-events:none}
+.loading-symbol{width:60px;height:60px;border:2px solid var(--gold);border-radius:50%;border-top-color:transparent;animation:spin 1s linear infinite}
+.loading-text{margin-top:1.5rem;font-family:'Cormorant Garamond',serif;color:var(--gold);letter-spacing:.2em;font-size:1.1rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@media(max-width:768px){
+  nav{padding:1rem 1.5rem}
+  .nav-links{display:none}
+  section{padding:6rem 1.5rem 3rem}
+  .tarot-card{width:130px;height:220px;margin-left:-65px;margin-top:-110px}
+  .tarot-stage{height:320px}
+  .chart-wheel{width:320px;height:320px}
+  .topic-orb{width:90px;height:90px}
+  .topic-orb .orb-icon{font-size:1.3rem}
+  .topic-orb .orb-label{font-size:.6rem}
+}
+</style>
+</head>
+<body>
+
+<div class="loading-screen" id="loadingScreen">
+  <div class="loading-symbol"></div>
+  <div class="loading-text">Открываем врата...</div>
+</div>
+
+<canvas id="starfield"></canvas>
+<div class="nebula"></div>
+
+<nav id="mainNav">
+  <a href="#" class="logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="18" stroke="#d4af37" stroke-width="1"/>
+        <path d="M20 4 C24 14, 30 18, 36 20 C30 22, 24 26, 20 36 C16 26, 10 22, 4 20 C10 18, 16 14, 20 4Z" stroke="#d4af37" stroke-width="1" fill="none"/>
+        <circle cx="20" cy="20" r="3" fill="#d4af37"/>
+      </svg>
+    </div>
+    <span class="logo-text">Астро-Таро</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#tarot">Таро</a></li>
+    <li><a href="#natal">Натальная карта</a></li>
+    <li><a href="#horoscope">Гороскоп</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="hero">
+  <div class="hero-subtitle">✦ Астро-таро на каждый день ✦</div>
+  <h1 class="hero-title">Где звёзды шепчут,<br>а карты говорят</h1>
+  <p class="hero-desc">Добро пожаловать в «Астро-таро на каждый день» — место, где древняя мудрость встречается с современной эстетикой. Раскройте тайны своей судьбы через Таро и астрологию.</p>
+  <div class="hero-buttons">
+    <button class="btn btn-primary" onclick="scrollToSection('tarot')">✦ Открыть карты Таро</button>
+    <button class="btn btn-secondary" onclick="scrollToSection('natal')">Построить карту звёзд</button>
+  </div>
+  <div class="scroll-indicator"><span></span></div>
+</section>
+
+<section class="tarot-section" id="tarot">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">✦ Расклад ✦</div>
+      <h2 class="section-title">Три карты судьбы</h2>
+      <p class="section-desc">Выберите тему, которая волнует ваше сердце, и позвольте картам раскрыть послание Вселенной</p>
+    </div>
+    <div class="tarot-topics reveal">
+      <div class="topic-orb active" data-topic="love" onclick="selectTopic(this)">
+        <span class="orb-icon">♡</span>
+        <span class="orb-label">Любовь</span>
+      </div>
+      <div class="topic-orb" data-topic="career" onclick="selectTopic(this)">
+        <span class="orb-icon">◆</span>
+        <span class="orb-label">Карьера</span>
+      </div>
+      <div class="topic-orb" data-topic="spirit" onclick="selectTopic(this)">
+        <span class="orb-icon">☽</span>
+        <span class="orb-label">Духовность</span>
+      </div>
+      <div class="topic-orb" data-topic="advice" onclick="selectTopic(this)">
+        <span class="orb-icon">✦</span>
+        <span class="orb-label">Совет дня</span>
+      </div>
+    </div>
+    <div class="tarot-stage reveal" id="tarotStage"></div>
+    <div class="tarot-controls reveal">
+      <button class="btn btn-secondary" onclick="shuffleAndDeal()">✦ Перетасовать и раздать</button>
+    </div>
+    <div class="tarot-interpretation" id="tarotInterp"></div>
+  </div>
+</section>
+
+<section class="natal-section" id="natal">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">✦ Астрология ✦</div>
+      <h2 class="section-title">Натальная карта</h2>
+      <p class="section-desc">Введите данные вашего рождения, чтобы увидеть уникальную карту неба в момент вашего появления и получить подробную трактовку по всем сферам жизни</p>
+    </div>
+    <div class="natal-form reveal">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Дата рождения</label>
+          <input type="date" id="birthDate" value="1995-06-15">
+        </div>
+        <div class="form-group">
+          <label>Время рождения</label>
+          <input type="time" id="birthTime" value="14:30">
+        </div>
+      </div>
+      <div class="form-group" style="margin-bottom:1.5rem">
+        <label>Место рождения</label>
+        <div class="city-input-wrapper">
+          <input type="text" id="birthCity" placeholder="Начните вводить название города..." autocomplete="off">
+          <div class="city-suggestions" id="citySuggestions"></div>
+        </div>
+      </div>
+      <button class="btn btn-primary" style="width:100%" onclick="calculateNatal()">✦ Рассчитать карту</button>
+    </div>
+    <div class="natal-chart-container" id="natalResult">
+      <div class="chart-visual">
+        <div class="chart-wheel-wrap">
+          <div class="chart-wheel" id="chartWheel"></div>
+        </div>
+        <div class="chart-info">
+          <h3 id="natalTitle">Ваша карта звёзд</h3>
+          <div class="chart-subtitle" id="natalSubtitle"></div>
+          <ul class="planet-list" id="planetList"></ul>
+          <div class="interpretation-blocks" id="interpretationBlocks"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="horoscope" style="background:linear-gradient(180deg,transparent,rgba(26,10,46,.3),transparent)">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">✦ Персональный прогноз ✦</div>
+      <h2 class="section-title">Индивидуальный гороскоп</h2>
+      <p class="section-desc">Уникальный разбор вашей астрологической карты с прогнозом на ближайший месяц</p>
+    </div>
+    <div class="natal-form reveal" style="max-width:500px">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Дата рождения</label>
+          <input type="date" id="horoDate" value="1995-06-15">
+        </div>
+        <div class="form-group">
+          <label>Время</label>
+          <input type="time" id="horoTime" value="14:30">
+        </div>
+      </div>
+      <div class="form-group" style="margin-bottom:1.5rem">
+        <label>Ваше имя</label>
+        <input type="text" id="horoName" placeholder="Как к вам обращаться?">
+      </div>
+      <button class="btn btn-primary" style="width:100%" onclick="generateHoroscope()">✦ Получить гороскоп</button>
+    </div>
+    <div class="horoscope-result" id="horoscopeResult"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo">✦ Астро-Таро ✦</div>
+    <div class="footer-links">
+      <a href="#tarot">Таро</a>
+      <a href="#natal">Натальная карта</a>
+      <a href="#horoscope">Гороскоп</a>
+    </div>
+    <div class="disclaimer">
+      <strong>✦ Предостережение оракула ✦</strong><br>
+      Информация на данном сайте носит исключительно ознакомительный и развлекательный характер. Результаты раскладов Таро, натальные карты и гороскопы не являются руководством к действию и не заменяют профессиональные медицинские, психологические или финансовые консультации. Принимая важные жизненные решения, опирайтесь на здравый смысл и мнение квалифицированных специалистов.
+    </div>
+    <div class="copyright">Создано с магией и заботой · Астро-таро на каждый день © 2026</div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('load', () => {
+  setTimeout(() => document.getElementById('loadingScreen').classList.add('hidden'), 1000);
+});
+
+const starCanvas = document.getElementById('starfield');
+const starCtx = starCanvas.getContext('2d');
+let stars = [], shootingStars = [];
+
+function resizeCanvas(){
+  starCanvas.width = window.innerWidth;
+  starCanvas.height = window.innerHeight;
+}
+resizeCanvas();
+window.addEventListener('resize', () => { resizeCanvas(); createStars(); });
+
+function createStars(){
+  stars = [];
+  const count = Math.floor((starCanvas.width * starCanvas.height) / 4000);
+  for(let i = 0; i < count; i++){
+    stars.push({
+      x: Math.random() * starCanvas.width,
+      y: Math.random() * starCanvas.height,
+      size: Math.random() * 1.5 + 0.3,
+      speed: Math.random() * 0.02 + 0.005,
+      phase: Math.random() * Math.PI * 2,
+      color: Math.random() > 0.85 ? '#d4af37' : (Math.random() > 0.7 ? '#c77dff' : '#e6e0f0')
+    });
+  }
+}
+createStars();
+
+let scrollOffset = 0;
+window.addEventListener('scroll', () => { scrollOffset = window.scrollY; });
+
+function drawStars(){
+  starCtx.clearRect(0, 0, starCanvas.width, starCanvas.height);
+  const time = Date.now() * 0.001;
+  stars.forEach(star => {
+    const twinkle = Math.sin(time * star.speed * 10 + star.phase) * 0.5 + 0.5;
+    let py = (star.y - scrollOffset * 0.05 * star.size) % starCanvas.height;
+    if(py < 0) py += starCanvas.height;
+    starCtx.globalAlpha = twinkle * 0.8 + 0.2;
+    starCtx.beginPath();
+    starCtx.arc(star.x, py, star.size, 0, Math.PI * 2);
+    starCtx.fillStyle = star.color;
+    starCtx.fill();
+    if(star.size > 1.2){
+      starCtx.globalAlpha = twinkle * 0.1;
+      starCtx.beginPath();
+      starCtx.arc(star.x, py, star.size * 3, 0, Math.PI * 2);
+      starCtx.fill();
+    }
+  });
+  starCtx.globalAlpha = 1;
+  
+  if(Math.random() < 0.003 && shootingStars.length < 2){
+    shootingStars.push({
+      x: Math.random() * starCanvas.width,
+      y: Math.random() * starCanvas.height * 0.5,
+      length: Math.random() * 80 + 40,
+      speed: Math.random() * 8 + 6,
+      angle: Math.PI / 4 + (Math.random() - 0.5) * 0.3,
+      opacity: 1
+    });
+  }
+  shootingStars = shootingStars.filter(s => {
+    s.x += Math.cos(s.angle) * s.speed;
+    s.y += Math.sin(s.angle) * s.speed;
+    s.opacity -= 0.015;
+    if(s.opacity <= 0) return false;
+    const grad = starCtx.createLinearGradient(s.x, s.y, s.x - Math.cos(s.angle) * s.length, s.y - Math.sin(s.angle) * s.length);
+    grad.addColorStop(0, `rgba(212, 175, 55, ${s.opacity})`);
+    grad.addColorStop(1, 'rgba(212, 175, 55, 0)');
+    starCtx.beginPath();
+    starCtx.moveTo(s.x, s.y);
+    starCtx.lineTo(s.x - Math.cos(s.angle) * s.length, s.y - Math.sin(s.angle) * s.length);
+    starCtx.strokeStyle = grad;
+    starCtx.lineWidth = 1.5;
+    starCtx.stroke();
+    return true;
+  });
+  requestAnimationFrame(drawStars);
+}
+drawStars();
+
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('mainNav');
+  if(window.scrollY > 50) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+});
+
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+const majorArcana = [
+  { num: '0', name: 'Шут', keyword: 'Новые начинания', svg: 'fool' },
+  { num: 'I', name: 'Маг', keyword: 'Воля и мастерство', svg: 'magician' },
+  { num: 'II', name: 'Верховная Жрица', keyword: 'Интуиция', svg: 'priestess' },
+  { num: 'III', name: 'Императрица', keyword: 'Изобилие', svg: 'empress' },
+  { num: 'IV', name: 'Император', keyword: 'Структура', svg: 'emperor' },
+  { num: 'V', name: 'Иерофант', keyword: 'Традиция', svg: 'hierophant' },
+  { num: 'VI', name: 'Влюблённые', keyword: 'Выбор', svg: 'lovers' },
+  { num: 'VII', name: 'Колесница', keyword: 'Победа', svg: 'chariot' },
+  { num: 'VIII', name: 'Сила', keyword: 'Внутренняя мощь', svg: 'strength' },
+  { num: 'IX', name: 'Отшельник', keyword: 'Мудрость', svg: 'hermit' },
+  { num: 'X', name: 'Колесо Фортуны', keyword: 'Судьба', svg: 'wheel' },
+  { num: 'XI', name: 'Справедливость', keyword: 'Истина', svg: 'justice' },
+  { num: 'XII', name: 'Повешенный', keyword: 'Жертва', svg: 'hanged' },
+  { num: 'XIII', name: 'Смерть', keyword: 'Трансформация', svg: 'death' },
+  { num: 'XIV', name: 'Умеренность', keyword: 'Баланс', svg: 'temperance' },
+  { num: 'XV', name: 'Дьявол', keyword: 'Искушение', svg: 'devil' },
+  { num: 'XVI', name: 'Башня', keyword: 'Разрушение', svg: 'tower' },
+  { num: 'XVII', name: 'Звезда', keyword: 'Надежда', svg: 'star' },
+  { num: 'XVIII', name: 'Луна', keyword: 'Иллюзии', svg: 'moon' },
+  { num: 'XIX', name: 'Солнце', keyword: 'Радость', svg: 'sun' },
+  { num: 'XX', name: 'Суд', keyword: 'Пробуждение', svg: 'judgement' },
+  { num: 'XXI', name: 'Мир', keyword: 'Завершение', svg: 'world' }
+];
+
+function getCardIllustration(cardIndex){
+  const card = majorArcana[cardIndex];
+  const svgs = {
+    star: `<svg viewBox="0 0 100 100"><circle cx="50" cy="40" r="15" fill="none" stroke="#d4af37" stroke-width="1"/><path d="M50 20 L53 35 L68 35 L56 44 L60 58 L50 50 L40 58 L44 44 L32 35 L47 35Z" fill="#d4af37" opacity=".3"/><path d="M30 70 Q50 60 70 70" stroke="#c77dff" stroke-width=".5" fill="none"/><circle cx="30" cy="30" r="2" fill="#d4af37"/><circle cx="70" cy="30" r="2" fill="#d4af37"/></svg>`,
+    moon: `<svg viewBox="0 0 100 100"><circle cx="50" cy="35" r="18" fill="none" stroke="#c77dff" stroke-width="1"/><circle cx="55" cy="35" r="14" fill="#0a0118"/><path d="M30 70 L35 55 L40 70 L35 65Z" fill="#d4af37" opacity=".4"/><path d="M60 70 L65 55 L70 70 L65 65Z" fill="#d4af37" opacity=".4"/><path d="M20 80 Q50 75 80 80" stroke="#c77dff" stroke-width=".5" fill="none"/></svg>`,
+    priestess: `<svg viewBox="0 0 100 100"><circle cx="50" cy="25" r="8" fill="none" stroke="#c77dff" stroke-width=".8"/><path d="M42 25 Q50 18 58 25" stroke="#d4af37" stroke-width=".5" fill="none"/><rect x="30" y="35" width="5" height="40" fill="none" stroke="#d4af37" stroke-width=".5"/><rect x="65" y="35" width="5" height="40" fill="none" stroke="#d4af37" stroke-width=".5"/><circle cx="50" cy="60" r="6" fill="none" stroke="#d4af37" stroke-width=".5"/><circle cx="50" cy="60" r="2" fill="#d4af37" opacity=".4"/></svg>`,
+    magician: `<svg viewBox="0 0 100 100"><path d="M50 15 C45 15 42 20 42 25 C42 30 45 32 50 32 C55 32 58 30 58 25 C58 20 55 15 50 15Z" fill="none" stroke="#d4af37" stroke-width=".8"/><path d="M30 15 Q50 10 70 15" stroke="#d4af37" stroke-width=".5" fill="none"/><circle cx="50" cy="50" r="12" fill="none" stroke="#c77dff" stroke-width=".5"/><circle cx="30" cy="75" r="4" fill="none" stroke="#d4af37" stroke-width=".5"/><rect x="55" y="73" width="6" height="6" fill="none" stroke="#d4af37" stroke-width=".5"/></svg>`,
+    fool: `<svg viewBox="0 0 100 100"><circle cx="50" cy="30" r="10" fill="none" stroke="#d4af37" stroke-width=".8"/><path d="M50 40 L50 65" stroke="#c77dff" stroke-width=".8"/><path d="M40 50 L60 50" stroke="#c77dff" stroke-width=".8"/><path d="M50 65 L40 80 M50 65 L60 80" stroke="#c77dff" stroke-width=".8"/><circle cx="65" cy="25" r="3" fill="#d4af37" opacity=".4"/></svg>`,
+    sun: `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="18" fill="#d4af37" opacity=".2"/><circle cx="50" cy="50" r="18" fill="none" stroke="#d4af37" stroke-width="1"/><circle cx="50" cy="50" r="10" fill="#d4af37" opacity=".3"/><line x1="50" y1="20" x2="50" y2="28" stroke="#d4af37" stroke-width="1"/><line x1="50" y1="72" x2="50" y2="80" stroke="#d4af37" stroke-width="1"/><line x1="20" y1="50" x2="28" y2="50" stroke="#d4af37" stroke-width="1"/><line x1="72" y1="50" x2="80" y2="50" stroke="#d4af37" stroke-width="1"/></svg>`,
+    world: `<svg viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="30" ry="35" fill="none" stroke="#d4af37" stroke-width=".8"/><ellipse cx="50" cy="50" rx="20" ry="35" fill="none" stroke="#c77dff" stroke-width=".5"/><line x1="20" y1="50" x2="80" y2="50" stroke="#d4af37" stroke-width=".3"/><circle cx="50" cy="50" r="5" fill="#d4af37" opacity=".3"/></svg>`,
+    empress: `<svg viewBox="0 0 100 100"><path d="M30 30 Q50 20 70 30 Q75 50 70 70 Q50 80 30 70 Q25 50 30 30Z" fill="none" stroke="#d4af37" stroke-width=".8"/><circle cx="50" cy="50" r="10" fill="none" stroke="#c77dff" stroke-width=".5"/></svg>`,
+    emperor: `<svg viewBox="0 0 100 100"><rect x="30" y="30" width="40" height="50" fill="none" stroke="#d4af37" stroke-width=".8"/><path d="M30 30 L50 20 L70 30" stroke="#d4af37" stroke-width=".8" fill="none"/><circle cx="50" cy="55" r="8" fill="none" stroke="#c77dff" stroke-width=".5"/></svg>`,
+    hierophant: `<svg viewBox="0 0 100 100"><path d="M40 25 L50 15 L60 25 L60 40 L40 40Z" fill="none" stroke="#d4af37" stroke-width=".8"/><rect x="35" y="40" width="30" height="40" fill="none" stroke="#d4af37" stroke-width=".5"/><circle cx="50" cy="60" r="6" fill="none" stroke="#c77dff" stroke-width=".5"/></svg>`,
+    lovers: `<svg viewBox="0 0 100 100"><circle cx="35" cy="45" r="10" fill="none" stroke="#c77dff" stroke-width=".8"/><circle cx="65" cy="45" r="10" fill="none" stroke="#d4af37" stroke-width=".8"/><path d="M50 70 L45 80 L55 80Z" fill="#d4af37" opacity=".4"/></svg>`,
+    chariot: `<svg viewBox="0 0 100 100"><rect x="30" y="40" width="40" height="30" fill="none" stroke="#d4af37" stroke-width=".8"/><circle cx="35" cy="75" r="6" fill="none" stroke="#d4af37" stroke-width=".5"/><circle cx="65" cy="75" r="6" fill="none" stroke="#d4af37" stroke-width=".5"/><path d="M50 25 L50 40" stroke="#c77dff" stroke-width=".8"/></svg>`,
+    strength: `<svg viewBox="0 0 100 100"><path d="M30 50 Q50 30 70 50 Q50 70 30 50Z" fill="none" stroke="#d4af37" stroke-width=".8"/><circle cx="50" cy="50" r="8" fill="none" stroke="#c77dff" stroke-width=".5"/></svg>`,
+    hermit: `<svg viewBox="0 0 100 100"><path d="M50 25 L50 75" stroke="#d4af37" stroke-width=".8"/><circle cx="50" cy="20" r="5" fill="#d4af37" opacity=".4"/><path d="M40 40 L60 40" stroke="#c77dff" stroke-width=".5"/></svg>`,
+    wheel: `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="25" fill="none" stroke="#d4af37" stroke-width=".8"/><circle cx="50" cy="50" r="15" fill="none" stroke="#c77dff" stroke-width=".5"/><circle cx="50" cy="50" r="5" fill="#d4af37" opacity=".4"/><line x1="50" y1="25" x2="50" y2="75" stroke="#d4af37" stroke-width=".3"/><line x1="25" y1="50" x2="75" y2="50" stroke="#d4af37" stroke-width=".3"/></svg>`,
+    justice: `<svg viewBox="0 0 100 100"><line x1="50" y1="25" x2="50" y2="75" stroke="#d4af37" stroke-width=".8"/><line x1="30" y1="40" x2="70" y2="40" stroke="#d4af37" stroke-width=".5"/><path d="M25 45 L35 45 L30 55Z" fill="none" stroke="#c77dff" stroke-width=".5"/><path d="M65 45 L75 45 L70 55Z" fill="none" stroke="#c77dff" stroke-width=".5"/></svg>`,
+    hanged: `<svg viewBox="0 0 100 100"><line x1="30" y1="25" x2="70" y2="25" stroke="#d4af37" stroke-width=".8"/><circle cx="50" cy="60" r="8" fill="none" stroke="#c77dff" stroke-width=".5"/><path d="M50 30 L50 52" stroke="#d4af37" stroke-width=".5"/></svg>`,
+    death: `<svg viewBox="0 0 100 100"><circle cx="50" cy="35" r="12" fill="none" stroke="#d4af37" stroke-width=".8"/><path d="M50 47 L50 70" stroke="#c77dff" stroke-width=".5"/><path d="M40 75 Q50 70 60 75" stroke="#d4af37" stroke-width=".3" fill="none"/></svg>`,
+    temperance: `<svg viewBox="0 0 100 100"><path d="M30 40 L45 60 L30 60Z" fill="none" stroke="#d4af37" stroke-width=".8"/><path d="M70 40 L55 60 L70 60Z" fill="none" stroke="#c77dff" stroke-width=".8"/><circle cx="50" cy="75" r="5" fill="#d4af37" opacity=".3"/></svg>`,
+    devil: `<svg viewBox="0 0 100 100"><path d="M35 35 L50 25 L65 35" stroke="#d4af37" stroke-width=".8" fill="none"/><circle cx="50" cy="50" r="12" fill="none" stroke="#c77dff" stroke-width=".5"/><path d="M50 62 L50 75" stroke="#d4af37" stroke-width=".5"/></svg>`,
+    tower: `<svg viewBox="0 0 100 100"><rect x="40" y="35" width="20" height="45" fill="none" stroke="#d4af37" stroke-width=".8"/><path d="M35 35 L50 25 L65 35" stroke="#d4af37" stroke-width=".8" fill="none"/><path d="M30 30 L45 45" stroke="#c77dff" stroke-width=".5"/></svg>`,
+    judgement: `<svg viewBox="0 0 100 100"><path d="M50 25 L50 40" stroke="#d4af37" stroke-width=".8"/><circle cx="50" cy="50" r="10" fill="none" stroke="#c77dff" stroke-width=".5"/><path d="M40 65 Q50 60 60 65" stroke="#d4af37" stroke-width=".5" fill="none"/></svg>`
+  };
+  return svgs[card.svg] || svgs.star;
+}
+
+function createCardBackSVG(){
+  return `<svg viewBox="0 0 100 160">
+    <rect x="5" y="5" width="90" height="150" rx="4" fill="none" stroke="#d4af37" stroke-width=".5"/>
+    <circle cx="50" cy="80" r="30" fill="none" stroke="#d4af37" stroke-width=".5"/>
+    <circle cx="50" cy="80" r="20" fill="none" stroke="#d4af37" stroke-width=".3"/>
+    <path d="M50 50 L50 110 M20 80 L80 80" stroke="#d4af37" stroke-width=".3"/>
+    <path d="M50 55 C55 65, 65 70, 75 80 C65 90, 55 95, 50 105 C45 95, 35 90, 25 80 C35 70, 45 65, 50 55Z" fill="none" stroke="#d4af37" stroke-width=".5"/>
+    <circle cx="50" cy="80" r="5" fill="#d4af37" opacity=".3"/>
+    <circle cx="50" cy="30" r="3" fill="none" stroke="#d4af37" stroke-width=".5"/>
+    <circle cx="50" cy="130" r="3" fill="none" stroke="#d4af37" stroke-width=".5"/>
+  </svg>`;
+}
+
+let currentTopic = 'love';
+let drawnCards = [];
+let isShuffling = false;
+
+function initTarotCards(){
+  const stage = document.getElementById('tarotStage');
+  stage.innerHTML = '';
+  for(let i = 0; i < 3; i++){
+    const card = document.createElement('div');
+    card.className = 'tarot-card';
+    card.dataset.idx = i;
+    card.innerHTML = `
+      <div class="card-face card-back">
+        <div class="card-back-pattern">${createCardBackSVG()}</div>
+      </div>
+      <div class="card-face card-front">
+        <div class="card-numeral" id="cardNum${i}"></div>
+        <div class="card-illustration" id="cardIllust${i}"></div>
+        <div class="card-name" id="cardName${i}"></div>
+        <div class="card-keyword" id="cardKey${i}"></div>
+      </div>
+    `;
+    card.addEventListener('click', () => flipCard(card, i));
+    stage.appendChild(card);
+  }
+}
+
+function selectTopic(el){
+  document.querySelectorAll('.topic-orb').forEach(o => o.classList.remove('active'));
+  el.classList.add('active');
+  currentTopic = el.dataset.topic;
+  shuffleAndDeal();
+}
+
+function shuffleAndDeal(){
+  if(isShuffling) return;
+  isShuffling = true;
+  
+  const cards = document.querySelectorAll('.tarot-card');
+  const interp = document.getElementById('tarotInterp');
+  interp.classList.remove('visible');
+  
+  cards.forEach(card => {
+    card.classList.remove('flipped');
+    card.style.left = '50%';
+    card.style.top = '50%';
+    card.style.marginLeft = '-90px';
+    card.style.marginTop = '-150px';
+    card.style.transform = 'rotate(0deg)';
+    card.style.zIndex = '1';
+  });
+  
+  cards.forEach((card, idx) => {
+    card.classList.add(`shuffling-${(idx % 3) + 1}`);
+  });
+  
+  setTimeout(() => {
+    cards.forEach(card => {
+      card.classList.remove('shuffling-1', 'shuffling-2', 'shuffling-3');
+    });
+    
+    const usedIndices = new Set();
+    drawnCards = [];
+    
+    cards.forEach((card, idx) => {
+      let cardIndex;
+      do {
+        cardIndex = Math.floor(Math.random() * majorArcana.length);
+      } while(usedIndices.has(cardIndex));
+      usedIndices.add(cardIndex);
+      
+      const arcana = majorArcana[cardIndex];
+      const isReversed = Math.random() > 0.75;
+      
+      document.getElementById(`cardNum${idx}`).textContent = arcana.num;
+      document.getElementById(`cardIllust${idx}`).innerHTML = getCardIllustration(cardIndex);
+      document.getElementById(`cardName${idx}`).textContent = arcana.name + (isReversed ? ' ⟲' : '');
+      document.getElementById(`cardKey${idx}`).textContent = arcana.keyword;
+      
+      drawnCards.push({ ...arcana, isReversed, position: idx, index: cardIndex });
+    });
+    
+    const positions = [
+      { left: 'calc(50% - 270px)', top: '50%', rotate: -8 },
+      { left: 'calc(50% - 90px)', top: '50%', rotate: 0 },
+      { left: 'calc(50% + 90px)', top: '50%', rotate: 8 }
+    ];
+    
+    cards.forEach((card, idx) => {
+      const pos = positions[idx];
+      card.style.left = pos.left;
+      card.style.top = pos.top;
+      card.style.marginLeft = '-90px';
+      card.style.marginTop = '-150px';
+      card.style.transform = `rotate(${pos.rotate}deg)`;
+      card.style.zIndex = idx + 1;
+    });
+    
+    isShuffling = false;
+  }, 1400);
+}
+
+function flipCard(cardEl, idx){
+  if(cardEl.classList.contains('flipped') || isShuffling) return;
+  cardEl.classList.add('flipped');
+  
+  const flippedCount = document.querySelectorAll('.tarot-card.flipped').length;
+  if(flippedCount === 3){
+    setTimeout(showUnifiedInterpretation, 1000);
+  }
+}
+
+function showUnifiedInterpretation(){
+  const topicNames = {
+    love: 'любви и отношений',
+    career: 'карьеры и реализации',
+    spirit: 'духовного пути',
+    advice: 'совет на сегодня'
+  };
+  const topic = topicNames[currentTopic];
+  const [c1, c2, c3] = drawnCards;
+  const reading = generateUnifiedReading(c1, c2, c3, currentTopic, topic);
+  
+  const interp = document.getElementById('tarotInterp');
+  interp.innerHTML = `
+    <h3>✦ Послание для вас ✦</h3>
+    <div class="cards-summary">
+      <div class="mini-card">${c1.name}${c1.isReversed ? ' ⟲' : ''}</div>
+      <div class="mini-card">${c2.name}${c2.isReversed ? ' ⟲' : ''}</div>
+      <div class="mini-card">${c3.name}${c3.isReversed ? ' ⟲' : ''}</div>
+    </div>
+    <div class="reading-text">${reading}</div>
+  `;
+  interp.classList.add('visible');
+  setTimeout(() => interp.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+}
+
+function generateUnifiedReading(c1, c2, c3, topic, topicName){
+  const cardEnergies = {
+    0: { light: 'свежесть нового начала, детская открытость миру', shadow: 'незрелость, неосторожность' },
+    1: { light: 'ваша личная сила и способность воплощать задуманное', shadow: 'манипуляции, использование таланта во вред' },
+    2: { light: 'глубокая интуиция и связь с тайным знанием', shadow: 'секреты, самообман, скрытые мотивы' },
+    3: { light: 'изобилие, творчество, расцвет женской энергии', shadow: 'зависимость от комфорта, лень' },
+    4: { light: 'структура, ответственность, зрелый подход', shadow: 'жёсткость, чрезмерный контроль' },
+    5: { light: 'мудрость традиций, духовное наставничество', shadow: 'догматизм, слепое следование правилам' },
+    6: { light: 'важный выбор сердца, гармония противоположностей', shadow: 'нерешительность, раздвоенность' },
+    7: { light: 'победа через концентрацию воли, движение к цели', shadow: 'потеря направления, агрессия' },
+    8: { light: 'внутренняя сила, мягкое укрощение страстей', shadow: 'слабость, подавленные эмоции' },
+    9: { light: 'мудрость уединения, поиск внутреннего света', shadow: 'изоляция, отрыв от мира' },
+    10: { light: 'поворот судьбы, благоприятные перемены', shadow: 'сопротивление переменам, стагнация' },
+    11: { light: 'истина, справедливость, кармический баланс', shadow: 'несправедливость, предвзятость' },
+    12: { light: 'новый взгляд через паузу, жертва ради роста', shadow: 'жертвенность без смысла, застой' },
+    13: { light: 'глубокая трансформация, освобождение от старого', shadow: 'сопротивление неизбежному, страх' },
+    14: { light: 'алхимия баланса, исцеление через умеренность', shadow: 'крайности, нетерпение' },
+    15: { light: 'работа с теневыми сторонами, сила желаний', shadow: 'зависимости, иллюзии материального' },
+    16: { light: 'освобождение через разрушение ложных структур', shadow: 'катастрофа, внезапные потери' },
+    17: { light: 'надежда, вдохновение, исцеление души', shadow: 'наивность, оторванность от реальности' },
+    18: { light: 'работа с подсознанием, пророческие сны', shadow: 'иллюзии, страхи, самообман' },
+    19: { light: 'радость, ясность, жизненная энергия', shadow: 'выгорание, ложный оптимизм' },
+    20: { light: 'пробуждение, прощение, исцеление рода', shadow: 'самокритика, неспособность отпустить прошлое' },
+    21: { light: 'целостность, завершение цикла, гармония', shadow: 'незавершённость, страх перед новым' }
+  };
+  
+  const e1 = cardEnergies[c1.index];
+  const e2 = cardEnergies[c2.index];
+  const e3 = cardEnergies[c3.index];
+  
+  const energy1 = c1.isReversed ? e1.shadow : e1.light;
+  const energy2 = c2.isReversed ? e2.shadow : e2.light;
+  const energy3 = c3.isReversed ? e3.shadow : e3.light;
+  
+  const narratives = {
+    love: [
+      `В сфере ${topicName} расклад разворачивается как история в трёх актах. Первая карта — <strong>${c1.name}</strong> — говорит о том, что в основе ваших отношений сейчас звучит ${energy1}. Это та энергия, которая привела вас к текущему моменту, фундамент, на котором строится всё остальное.`,
+      `В настоящем проявляется <strong>${c2.name}</strong>, и её послание таково: ${energy2}. Это ключевой вызов момента — то, с чем вам нужно встретиться честно, без иллюзий. Карта указывает на качество, которое либо расцветает в вашей связи, либо требует осознанной работы.`,
+      `Третья карта — <strong>${c3.name}</strong> — приоткрывает завесу будущего: ${energy3}. Это не приговор, а направление. Если вы прислушаетесь к посланиям первых двух карт, эта энергия раскроется в своём высшем проявлении.`,
+      `<em>Общее послание триады:</em> Вселенная приглашает вас пройти путь от ${c1.keyword.toLowerCase()} через ${c2.keyword.toLowerCase()} к ${c3.keyword.toLowerCase()}. В этом потоке скрыт ответ на ваш вопрос о ${topicName}. Доверяйте процессу и не торопите события — каждая карта пришла не случайно.`
+    ],
+    career: [
+      `В сфере ${topicName} три карты складываются в ясную историю вашего профессионального пути. <strong>${c1.name}</strong> указывает на отправную точку: ${energy1}. Это тот ресурс или вызов, с которым вы входите в текущий период.`,
+      `В центре расклада — <strong>${c2.name}</strong>, и её голос звучит так: ${energy2}. Это главная рабочая задача ближайшего времени. Карта показывает, куда направить фокус внимания, какие качества включить, а какие — отпустить.`,
+      `<strong>${c3.name}</strong> завершает картину, обещая: ${energy3}. Это плод ваших усилий, если вы останетесь верны своему пути. Карта описывает энергию, которая будет доминировать в вашей профессиональной реальности.`,
+      `<em>Общее послание триады:</em> Ваш путь сейчас проходит через арки ${c1.keyword.toLowerCase()} → ${c2.keyword.toLowerCase()} → ${c3.keyword.toLowerCase()}. Это не случайная последовательность — это ритм, в котором работает ваша карьера. Следуйте ему, и результаты придут естественно.`
+    ],
+    spirit: [
+      `На вашем духовном пути три карты образуют священную триаду. <strong>${c1.name}</strong> показывает, с какой энергией вы входите в этот период: ${energy1}. Это ваш стартовый ресурс, дар, который уже есть в вашем распоряжении.`,
+      `<strong>${c2.name}</strong> — карта инициации настоящего: ${energy2}. Это урок, который жизнь предлагает вам прямо сейчас. Не избегайте его — в нём скрыт ключ к следующему уровню сознания.`,
+      `<strong>${c3.name}</strong> приоткрывает завесу того, кем вы становитесь: ${energy3}. Это качество, которое расцветёт в вас, если вы честно пройдёте через первые две арки.`,
+      `<em>Общее послание триады:</em> Ваша душа движется по маршруту ${c1.keyword.toLowerCase()} → ${c2.keyword.toLowerCase()} → ${c3.keyword.toLowerCase()}. Это путь трансформации, и каждая его точка необходима. Не пытайтесь перепрыгнуть через второй этап — именно в нём скрыто главное лекарство.`
+    ],
+    advice: [
+      `Сегодняшний день разворачивается под знаком трёх энергий. <strong>${c1.name}</strong> задаёт фон утра и первой половины дня: ${energy1}. Это качество, которое поможет вам войти в день осознанно.`,
+      `В центре дня звучит <strong>${c2.name}</strong>: ${energy2}. Это главный фокус — то, на что стоит направить внимание в ключевых решениях и встречах. Карта-камертон, по которой можно настроить свои действия.`,
+      `Вечер и итог дня несёт <strong>${c3.name}</strong>: ${energy3}. Это энергия завершения, то, с чем вы ляжете спать и что заберёте с собой в завтра.`,
+      `<em>Общее послание триады:</em> Ритм вашего дня: ${c1.keyword.toLowerCase()} → ${c2.keyword.toLowerCase()} → ${c3.keyword.toLowerCase()}. Двигайтесь в этом потоке — и день сложится гармонично. Вселенная поддерживает тех, кто чувствует её ритм.`
+    ]
+  };
+  
+  return narratives[topic].map(p => `<p>${p}</p>`).join('');
+}
+
+initTarotCards();
+setTimeout(shuffleAndDeal, 1500);
+
+const citiesDB = [
+  { name: 'Москва', region: 'Московская область', lat: 55.7558, lng: 37.6173, tz: 3 },
+  { name: 'Санкт-Петербург', region: 'Ленинградская область', lat: 59.9343, lng: 30.3351, tz: 3 },
+  { name: 'Новосибирск', region: 'Новосибирская область', lat: 55.0084, lng: 82.9357, tz: 7 },
+  { name: 'Екатеринбург', region: 'Свердловская область', lat: 56.8389, lng: 60.6057, tz: 5 },
+  { name: 'Казань', region: 'Татарстан', lat: 55.7887, lng: 49.1221, tz: 3 },
+  { name: 'Нижний Новгород', region: 'Нижегородская область', lat: 56.2965, lng: 43.9361, tz: 3 },
+  { name: 'Челябинск', region: 'Челябинская область', lat: 55.1644, lng: 61.4368, tz: 5 },
+  { name: 'Самара', region: 'Самарская область', lat: 53.2001, lng: 50.15, tz: 4 },
+  { name: 'Омск', region: 'Омская область', lat: 54.9885, lng: 73.3242, tz: 6 },
+  { name: 'Ростов-на-Дону', region: 'Ростовская область', lat: 47.2357, lng: 39.7015, tz: 3 },
+  { name: 'Уфа', region: 'Башкортостан', lat: 54.7388, lng: 55.9721, tz: 5 },
+  { name: 'Красноярск', region: 'Красноярский край', lat: 56.0153, lng: 92.8932, tz: 7 },
+  { name: 'Пермь', region: 'Пермский край', lat: 58.0105, lng: 56.2502, tz: 5 },
+  { name: 'Воронеж', region: 'Воронежская область', lat: 51.672, lng: 39.1843, tz: 3 },
+  { name: 'Волгоград', region: 'Волгоградская область', lat: 48.708, lng: 44.5133, tz: 3 },
+  { name: 'Краснодар', region: 'Краснодарский край', lat: 45.0355, lng: 38.9753, tz: 3 },
+  { name: 'Саратов', region: 'Саратовская область', lat: 51.5406, lng: 46.0086, tz: 4 },
+  { name: 'Тюмень', region: 'Тюменская область', lat: 57.1553, lng: 65.5619, tz: 5 },
+  { name: 'Тольятти', region: 'Самарская область', lat: 53.5303, lng: 49.3461, tz: 4 },
+  { name: 'Ижевск', region: 'Удмуртия', lat: 56.8526, lng: 53.2115, tz: 4 },
+  { name: 'Барнаул', region: 'Алтайский край', lat: 53.3469, lng: 83.786, tz: 7 },
+  { name: 'Ульяновск', region: 'Ульяновская область', lat: 54.3182, lng: 48.3836, tz: 4 },
+  { name: 'Иркутск', region: 'Иркутская область', lat: 52.287, lng: 104.305, tz: 8 },
+  { name: 'Хабаровск', region: 'Хабаровский край', lat: 48.5027, lng: 135.066, tz: 10 },
+  { name: 'Владивосток', region: 'Приморский край', lat: 43.1198, lng: 131.8869, tz: 10 },
+  { name: 'Ярославль', region: 'Ярославская область', lat: 57.6261, lng: 39.8845, tz: 3 },
+  { name: 'Махачкала', region: 'Дагестан', lat: 42.9849, lng: 47.5047, tz: 3 },
+  { name: 'Томск', region: 'Томская область', lat: 56.4977, lng: 84.9744, tz: 7 },
+  { name: 'Оренбург', region: 'Оренбургская область', lat: 51.7727, lng: 55.0988, tz: 5 },
+  { name: 'Кемерово', region: 'Кемеровская область', lat: 55.3547, lng: 86.0872, tz: 7 },
+  { name: 'Новокузнецк', region: 'Кемеровская область', lat: 53.7596, lng: 87.1241, tz: 7 },
+  { name: 'Рязань', region: 'Рязанская область', lat: 54.6293, lng: 39.7369, tz: 3 },
+  { name: 'Астрахань', region: 'Астраханская область', lat: 46.3497, lng: 48.0408, tz: 4 },
+  { name: 'Набережные Челны', region: 'Татарстан', lat: 55.7461, lng: 52.362, tz: 3 },
+  { name: 'Пенза', region: 'Пензенская область', lat: 53.1959, lng: 45.0183, tz: 3 },
+  { name: 'Липецк', region: 'Липецкая область', lat: 52.6031, lng: 39.5708, tz: 3 },
+  { name: 'Киров', region: 'Кировская область', lat: 58.5965, lng: 49.1073, tz: 3 },
+  { name: 'Чебоксары', region: 'Чувашия', lat: 56.1322, lng: 47.2519, tz: 3 },
+  { name: 'Тула', region: 'Тульская область', lat: 54.1961, lng: 37.6186, tz: 3 },
+  { name: 'Калининград', region: 'Калининградская область', lat: 54.7104, lng: 20.4522, tz: 2 },
+  { name: 'Курск', region: 'Курская область', lat: 51.7373, lng: 36.192, tz: 3 },
+  { name: 'Севастополь', region: 'Крым', lat: 44.6167, lng: 33.5254, tz: 3 },
+  { name: 'Симферополь', region: 'Крым', lat: 44.9521, lng: 34.1024, tz: 3 },
+  { name: 'Ставрополь', region: 'Ставропольский край', lat: 45.0445, lng: 41.969, tz: 3 },
+  { name: 'Тверь', region: 'Тверская область', lat: 56.8587, lng: 35.9176, tz: 3 },
+  { name: 'Магнитогорск', region: 'Челябинская область', lat: 53.4186, lng: 58.9836, tz: 5 },
+  { name: 'Сочи', region: 'Краснодарский край', lat: 43.6028, lng: 39.7342, tz: 3 },
+  { name: 'Иваново', region: 'Ивановская область', lat: 57.0007, lng: 40.9714, tz: 3 },
+  { name: 'Брянск', region: 'Брянская область', lat: 53.2521, lng: 34.3717, tz: 3 },
+  { name: 'Белгород', region: 'Белгородская область', lat: 50.5997, lng: 36.5882, tz: 3 },
+  { name: 'Сургут', region: 'ХМАО', lat: 61.254, lng: 73.3966, tz: 5 },
+  { name: 'Владимир', region: 'Владимирская область', lat: 56.129, lng: 40.4067, tz: 3 },
+  { name: 'Архангельск', region: 'Архангельская область', lat: 64.5401, lng: 40.5433, tz: 3 },
+  { name: 'Калуга', region: 'Калужская область', lat: 54.5293, lng: 36.2754, tz: 3 },
+  { name: 'Чита', region: 'Забайкальский край', lat: 52.0332, lng: 113.4945, tz: 9 },
+  { name: 'Нижневартовск', region: 'ХМАО', lat: 60.9344, lng: 76.5536, tz: 5 },
+  { name: 'Грозный', region: 'Чечня', lat: 43.3179, lng: 45.6981, tz: 3 },
+  { name: 'Йошкар-Ола', region: 'Марий Эл', lat: 56.6388, lng: 47.8907, tz: 3 },
+  { name: 'Тамбов', region: 'Тамбовская область', lat: 52.7213, lng: 41.4523, tz: 3 },
+  { name: 'Саранск', region: 'Мордовия', lat: 54.1838, lng: 45.1744, tz: 3 },
+  { name: 'Якутск', region: 'Якутия', lat: 62.0355, lng: 129.6755, tz: 9 },
+  { name: 'Кострома', region: 'Костромская область', lat: 57.7665, lng: 40.9269, tz: 3 },
+  { name: 'Вологда', region: 'Вологодская область', lat: 59.2239, lng: 39.8847, tz: 3 },
+  { name: 'Курган', region: 'Курганская область', lat: 55.4481, lng: 65.3474, tz: 5 },
+  { name: 'Великий Новгород', region: 'Новгородская область', lat: 58.5225, lng: 31.2758, tz: 3 },
+  { name: 'Мурманск', region: 'Мурманская область', lat: 68.9585, lng: 33.0827, tz: 3 },
+  { name: 'Петрозаводск', region: 'Карелия', lat: 61.7849, lng: 34.3469, tz: 3 },
+  { name: 'Нижнекамск', region: 'Татарстан', lat: 55.6344, lng: 51.8157, tz: 3 },
+  { name: 'Комсомольск-на-Амуре', region: 'Хабаровский край', lat: 50.55, lng: 137.0, tz: 10 },
+  { name: 'Благовещенск', region: 'Амурская область', lat: 50.2785, lng: 127.5265, tz: 9 },
+  { name: 'Псков', region: 'Псковская область', lat: 57.8136, lng: 28.3308, tz: 3 },
+  { name: 'Абакан', region: 'Хакасия', lat: 53.7167, lng: 91.4333, tz: 7 },
+  { name: 'Норильск', region: 'Красноярский край', lat: 69.3558, lng: 88.1893, tz: 7 },
+  { name: 'Сыктывкар', region: 'Коми', lat: 61.6688, lng: 50.8364, tz: 3 },
+  { name: 'Братск', region: 'Иркутская область', lat: 56.15, lng: 101.6167, tz: 8 },
+  { name: 'Дзержинск', region: 'Нижегородская область', lat: 56.2383, lng: 43.4611, tz: 3 },
+  { name: 'Орск', region: 'Оренбургская область', lat: 51.2, lng: 58.57, tz: 5 },
+  { name: 'Ангарск', region: 'Иркутская область', lat: 52.5444, lng: 103.8889, tz: 8 },
+  { name: 'Северодвинск', region: 'Архангельская область', lat: 64.5667, lng: 39.8333, tz: 3 },
+  { name: 'Альметьевск', region: 'Татарстан', lat: 54.9, lng: 52.3167, tz: 3 },
+  { name: 'Петропавловск-Камчатский', region: 'Камчатский край', lat: 53.0452, lng: 158.6514, tz: 12 },
+  { name: 'Южно-Сахалинск', region: 'Сахалинская область', lat: 46.9641, lng: 142.7286, tz: 11 },
+  { name: 'Уссурийск', region: 'Приморский край', lat: 43.8, lng: 131.95, tz: 10 },
+  { name: 'Элиста', region: 'Калмыкия', lat: 46.3078, lng: 44.2558, tz: 3 },
+  { name: 'Череповец', region: 'Вологодская область', lat: 59.1225, lng: 37.9147, tz: 3 },
+  { name: 'Волжский', region: 'Волгоградская область', lat: 48.8, lng: 44.7667, tz: 3 },
+  { name: 'Черкесск', region: 'Карачаево-Черкесия', lat: 44.2233, lng: 42.0578, tz: 3 },
+  { name: 'Нальчик', region: 'Кабардино-Балкария', lat: 43.4981, lng: 43.6175, tz: 3 },
+  { name: 'Владикавказ', region: 'Северная Осетия', lat: 43.0241, lng: 44.6825, tz: 3 },
+  { name: 'Анапа', region: 'Краснодарский край', lat: 44.8948, lng: 37.3222, tz: 3 },
+  { name: 'Апатиты', region: 'Мурманская область', lat: 67.5667, lng: 33.4, tz: 3 },
+  { name: 'Ачинск', region: 'Красноярский край', lat: 56.2667, lng: 90.5, tz: 7 },
+  { name: 'Бердск', region: 'Новосибирская область', lat: 54.758, lng: 83.096, tz: 7 },
+  { name: 'Березники', region: 'Пермский край', lat: 59.4, lng: 56.8167, tz: 5 },
+  { name: 'Бийск', region: 'Алтайский край', lat: 52.54, lng: 85.21, tz: 7 },
+  { name: 'Великие Луки', region: 'Псковская область', lat: 56.3333, lng: 30.5333, tz: 3 },
+  { name: 'Волгодонск', region: 'Ростовская область', lat: 47.5167, lng: 42.2, tz: 3 },
+  { name: 'Геленджик', region: 'Краснодарский край', lat: 44.5636, lng: 38.0753, tz: 3 },
+  { name: 'Георгиевск', region: 'Ставропольский край', lat: 44.15, lng: 43.4667, tz: 3 },
+  { name: 'Дербент', region: 'Дагестан', lat: 42.0667, lng: 48.2833, tz: 3 },
+  { name: 'Евпатория', region: 'Крым', lat: 45.1908, lng: 33.3639, tz: 3 },
+  { name: 'Елец', region: 'Липецкая область', lat: 52.6167, lng: 38.5, tz: 3 },
+  { name: 'Железноводск', region: 'Ставропольский край', lat: 44.1333, lng: 43.0167, tz: 3 },
+  { name: 'Зеленодольск', region: 'Татарстан', lat: 55.85, lng: 48.5167, tz: 3 },
+  { name: 'Канск', region: 'Красноярский край', lat: 56.2, lng: 95.7, tz: 7 },
+  { name: 'Клин', region: 'Московская область', lat: 56.3333, lng: 36.7333, tz: 3 },
+  { name: 'Ковров', region: 'Владимирская область', lat: 56.35, lng: 41.3167, tz: 3 },
+  { name: 'Котлас', region: 'Архангельская область', lat: 61.25, lng: 46.65, tz: 3 },
+  { name: 'Краснотурьинск', region: 'Свердловская область', lat: 59.7667, lng: 60.0167, tz: 5 },
+  { name: 'Кропоткин', region: 'Краснодарский край', lat: 45.4333, lng: 40.5667, tz: 3 },
+  { name: 'Крымск', region: 'Краснодарский край', lat: 44.9333, lng: 37.9833, tz: 3 },
+  { name: 'Лесосибирск', region: 'Красноярский край', lat: 58.2333, lng: 92.4833, tz: 7 },
+  { name: 'Майкоп', region: 'Адыгея', lat: 44.6098, lng: 40.1006, tz: 3 },
+  { name: 'Мичуринск', region: 'Тамбовская область', lat: 52.9, lng: 40.5, tz: 3 },
+  { name: 'Находка', region: 'Приморский край', lat: 42.8244, lng: 132.8928, tz: 10 },
+  { name: 'Невинномысск', region: 'Ставропольский край', lat: 44.6333, lng: 41.9333, tz: 3 },
+  { name: 'Нефтекамск', region: 'Башкортостан', lat: 56.0833, lng: 54.2667, tz: 5 },
+  { name: 'Нефтеюганск', region: 'ХМАО', lat: 61.1, lng: 72.6, tz: 5 },
+  { name: 'Новомосковск', region: 'Тульская область', lat: 54.0167, lng: 38.2833, tz: 3 },
+  { name: 'Новотроицк', region: 'Оренбургская область', lat: 52.9667, lng: 58.3167, tz: 5 },
+  { name: 'Ноябрьск', region: 'ЯНАО', lat: 63.2, lng: 75.45, tz: 5 },
+  { name: 'Первоуральск', region: 'Свердловская область', lat: 56.9167, lng: 59.95, tz: 5 },
+  { name: 'Рубцовск', region: 'Алтайский край', lat: 51.5, lng: 81.2, tz: 7 },
+  { name: 'Салават', region: 'Башкортостан', lat: 53.3667, lng: 55.9167, tz: 5 },
+  { name: 'Сарапул', region: 'Удмуртия', lat: 56.4667, lng: 53.8, tz: 4 },
+  { name: 'Саров', region: 'Нижегородская область', lat: 54.9333, lng: 43.3167, tz: 3 },
+  { name: 'Северск', region: 'Томская область', lat: 56.6, lng: 84.8833, tz: 7 },
+  { name: 'Сергиев Посад', region: 'Московская область', lat: 56.3, lng: 38.1333, tz: 3 },
+  { name: 'Сибай', region: 'Башкортостан', lat: 52.7167, lng: 58.6667, tz: 5 },
+  { name: 'Славянск-на-Кубани', region: 'Краснодарский край', lat: 45.45, lng: 38.2167, tz: 3 },
+  { name: 'Соликамск', region: 'Пермский край', lat: 59.6333, lng: 56.7667, tz: 5 },
+  { name: 'Солнечногорск', region: 'Московская область', lat: 56.1833, lng: 36.9833, tz: 3 },
+  { name: 'Старый Оскол', region: 'Белгородская область', lat: 51.3, lng: 37.85, tz: 3 },
+  { name: 'Стерлитамак', region: 'Башкортостан', lat: 53.6347, lng: 55.9467, tz: 5 },
+  { name: 'Таганрог', region: 'Ростовская область', lat: 47.2421, lng: 38.8789, tz: 3 },
+  { name: 'Тобольск', region: 'Тюменская область', lat: 58.2, lng: 68.25, tz: 5 },
+  { name: 'Тихорецк', region: 'Краснодарский край', lat: 45.85, lng: 40.1333, tz: 3 },
+  { name: 'Туапсе', region: 'Краснодарский край', lat: 44.1, lng: 39.0833, tz: 3 },
+  { name: 'Усинск', region: 'Коми', lat: 65.9833, lng: 57.55, tz: 3 },
+  { name: 'Ухта', region: 'Коми', lat: 63.5667, lng: 53.7, tz: 3 },
+  { name: 'Хасавюрт', region: 'Дагестан', lat: 43.25, lng: 46.5833, tz: 3 },
+  { name: 'Чайковский', region: 'Пермский край', lat: 56.7667, lng: 54.15, tz: 5 },
+  { name: 'Чапаевск', region: 'Самарская область', lat: 52.9, lng: 49.7167, tz: 4 },
+  { name: 'Черемхово', region: 'Иркутская область', lat: 53.1333, lng: 103.0667, tz: 8 },
+  { name: 'Шахты', region: 'Ростовская область', lat: 47.7, lng: 40.2167, tz: 3 },
+  { name: 'Электросталь', region: 'Московская область', lat: 55.7833, lng: 38.45, tz: 3 },
+  { name: 'Югорск', region: 'ХМАО', lat: 61.2833, lng: 67.4667, tz: 5 },
+  { name: 'Биробиджан', region: 'Еврейская АО', lat: 48.7942, lng: 132.9211, tz: 10 },
+  { name: 'Горно-Алтайск', region: 'Алтай', lat: 50.5, lng: 86.0, tz: 7 },
+  { name: 'Кызыл', region: 'Тыва', lat: 51.7191, lng: 94.4378, tz: 7 },
+  { name: 'Анадырь', region: 'Чукотка', lat: 64.7347, lng: 177.5106, tz: 12 },
+  { name: 'Салехард', region: 'ЯНАО', lat: 66.53, lng: 66.6, tz: 5 },
+  { name: 'Магадан', region: 'Магаданская область', lat: 59.5667, lng: 150.8, tz: 11 },
+  { name: 'Нарьян-Мар', region: 'Ненецкий АО', lat: 67.638, lng: 53.0066, tz: 3 },
+  { name: 'Подольск', region: 'Московская область', lat: 55.4309, lng: 37.5735, tz: 3 },
+  { name: 'Балашиха', region: 'Московская область', lat: 55.7963, lng: 37.9561, tz: 3 },
+  { name: 'Химки', region: 'Московская область', lat: 55.8886, lng: 37.4269, tz: 3 },
+  { name: 'Мытищи', region: 'Московская область', lat: 55.9116, lng: 37.7308, tz: 3 },
+  { name: 'Люберцы', region: 'Московская область', lat: 55.6766, lng: 37.8931, tz: 3 },
+  { name: 'Королёв', region: 'Московская область', lat: 55.9161, lng: 37.8545, tz: 3 },
+  { name: 'Красногорск', region: 'Московская область', lat: 55.8333, lng: 37.3167, tz: 3 },
+  { name: 'Одинцово', region: 'Московская область', lat: 55.6733, lng: 37.2733, tz: 3 },
+  { name: 'Коломна', region: 'Московская область', lat: 55.0789, lng: 38.7667, tz: 3 },
+  { name: 'Серпухов', region: 'Московская область', lat: 54.9167, lng: 37.4167, tz: 3 },
+  { name: 'Ногинск', region: 'Московская область', lat: 55.8583, lng: 38.45, tz: 3 },
+  { name: 'Щёлково', region: 'Московская область', lat: 55.9167, lng: 38.0, tz: 3 },
+  { name: 'Орехово-Зуево', region: 'Московская область', lat: 55.8, lng: 38.9833, tz: 3 },
+  { name: 'Пушкино', region: 'Московская область', lat: 56.0167, lng: 37.85, tz: 3 },
+  { name: 'Жуковский', region: 'Московская область', lat: 55.5953, lng: 38.12, tz: 3 },
+  { name: 'Раменское', region: 'Московская область', lat: 55.5667, lng: 38.2333, tz: 3 },
+  { name: 'Долгопрудный', region: 'Московская область', lat: 55.9333, lng: 37.5167, tz: 3 },
+  { name: 'Реутов', region: 'Московская область', lat: 55.7667, lng: 37.8667, tz: 3 },
+  { name: 'Гатчина', region: 'Ленинградская область', lat: 59.5667, lng: 30.1333, tz: 3 },
+  { name: 'Выборг', region: 'Ленинградская область', lat: 60.7, lng: 28.75, tz: 3 },
+  { name: 'Сосновый Бор', region: 'Ленинградская область', lat: 59.9, lng: 29.1, tz: 3 },
+  { name: 'Всеволожск', region: 'Ленинградская область', lat: 60.0167, lng: 30.65, tz: 3 },
+  { name: 'Кириши', region: 'Ленинградская область', lat: 59.35, lng: 32.0167, tz: 3 },
+  { name: 'Ялта', region: 'Крым', lat: 44.4994, lng: 34.155, tz: 3 },
+  { name: 'Рыбинск', region: 'Ярославская область', lat: 58.0475, lng: 38.8425, tz: 3 },
+  { name: 'Прокопьевск', region: 'Кемеровская область', lat: 53.9, lng: 86.72, tz: 7 },
+  { name: 'Балаково', region: 'Саратовская область', lat: 52.0333, lng: 47.8, tz: 4 },
+  { name: 'Копейск', region: 'Челябинская область', lat: 55.09, lng: 61.41, tz: 5 },
+  { name: 'Новочеркасск', region: 'Ростовская область', lat: 47.4167, lng: 40.1, tz: 3 },
+  { name: 'Златоуст', region: 'Челябинская область', lat: 55.1667, lng: 59.6667, tz: 5 },
+  { name: 'Усть-Илимск', region: 'Иркутская область', lat: 58.0, lng: 102.7, tz: 8 },
+  { name: 'Чехов', region: 'Московская область', lat: 55.15, lng: 37.4667, tz: 3 },
+  { name: 'Фрязино', region: 'Московская область', lat: 55.95, lng: 38.05, tz: 3 },
+  { name: 'Ивантеевка', region: 'Московская область', lat: 55.97, lng: 37.92, tz: 3 },
+  { name: 'Лобня', region: 'Московская область', lat: 56.0, lng: 37.4833, tz: 3 },
+  { name: 'Видное', region: 'Московская область', lat: 55.55, lng: 37.7, tz: 3 },
+  { name: 'Домодедово', region: 'Московская область', lat: 55.4, lng: 37.8, tz: 3 },
+  { name: 'Дубна', region: 'Московская область', lat: 56.7333, lng: 37.1667, tz: 3 },
+  { name: 'Звенигород', region: 'Московская область', lat: 55.7333, lng: 36.85, tz: 3 },
+  { name: 'Истра', region: 'Московская область', lat: 55.9167, lng: 36.8667, tz: 3 },
+  { name: 'Луховицы', region: 'Московская область', lat: 54.95, lng: 39.0333, tz: 3 },
+  { name: 'Можайск', region: 'Московская область', lat: 55.5, lng: 36.0167, tz: 3 },
+  { name: 'Руза', region: 'Московская область', lat: 55.7, lng: 36.2, tz: 3 },
+  { name: 'Ступино', region: 'Московская область', lat: 54.9, lng: 38.0833, tz: 3 },
+  { name: 'Талдом', region: 'Московская область', lat: 56.7333, lng: 37.5333, tz: 3 },
+  { name: 'Шатура', region: 'Московская область', lat: 55.5833, lng: 39.65, tz: 3 },
+  { name: 'Краснознаменск', region: 'Московская область', lat: 55.6, lng: 37.0, tz: 3 },
+  { name: 'Власиха', region: 'Московская область', lat: 55.7333, lng: 37.2333, tz: 3 },
+  { name: 'Молодёжный', region: 'Московская область', lat: 55.8667, lng: 37.3667, tz: 3 },
+  { name: 'Северный', region: 'Московская область', lat: 55.9333, lng: 37.5667, tz: 3 }
+];
+
+const cityInput = document.getElementById('birthCity');
+const citySuggestions = document.getElementById('citySuggestions');
+let selectedCity = null;
+let activeSuggestionIdx = -1;
+
+cityInput.addEventListener('input', (e) => {
+  const val = e.target.value.toLowerCase().trim();
+  selectedCity = null;
+  activeSuggestionIdx = -1;
+  
+  if(val.length < 1){
+    citySuggestions.classList.remove('visible');
+    return;
+  }
+  
+  const matches = citiesDB.filter(c => 
+    c.name.toLowerCase().startsWith(val) || c.name.toLowerCase().includes(val)
+  ).slice(0, 12);
+  
+  if(matches.length === 0){
+    citySuggestions.innerHTML = '<div class="city-suggestion" style="color:var(--text-dim)">Город не найден. Попробуйте другое написание.</div>';
+    citySuggestions.classList.add('visible');
+    return;
+  }
+  
+  citySuggestions.innerHTML = matches.map((c, i) => 
+    `<div class="city-suggestion" data-idx="${i}" data-name="${c.name}">
+      ${c.name}${c.region ? `<span class="city-region">${c.region}</span>` : ''}
+    </div>`
+  ).join('');
+  citySuggestions.classList.add('visible');
+  
+  document.querySelectorAll('.city-suggestion[data-idx]').forEach((el, i) => {
+    el.addEventListener('click', () => {
+      const city = matches[i];
+      cityInput.value = city.name;
+      selectedCity = city;
+      citySuggestions.classList.remove('visible');
+    });
+  });
+});
+
+cityInput.addEventListener('keydown', (e) => {
+  const suggestions = document.querySelectorAll('.city-suggestion[data-idx]');
+  if(!suggestions.length) return;
+  
+  if(e.key === 'ArrowDown'){
+    e.preventDefault();
+    activeSuggestionIdx = Math.min(activeSuggestionIdx + 1, suggestions.length - 1);
+    updateActiveSuggestion(suggestions);
+  } else if(e.key === 'ArrowUp'){
+    e.preventDefault();
+    activeSuggestionIdx = Math.max(activeSuggestionIdx - 1, 0);
+    updateActiveSuggestion(suggestions);
+  } else if(e.key === 'Enter' && activeSuggestionIdx >= 0){
+    e.preventDefault();
+    suggestions[activeSuggestionIdx].click();
+  }
+});
+
+function updateActiveSuggestion(suggestions){
+  suggestions.forEach((s, i) => s.classList.toggle('active', i === activeSuggestionIdx));
+}
+
+document.addEventListener('click', (e) => {
+  if(!e.target.closest('.city-input-wrapper')) citySuggestions.classList.remove('visible');
+});
+
+const zodiacSigns = [
+  { name: 'Овен', symbol: '♈', element: 'Огонь', quality: 'Кардинальный' },
+  { name: 'Телец', symbol: '♉', element: 'Земля', quality: 'Фиксированный' },
+  { name: 'Близнецы', symbol: '♊', element: 'Воздух', quality: 'Мутабельный' },
+  { name: 'Рак', symbol: '♋', element: 'Вода', quality: 'Кардинальный' },
+  { name: 'Лев', symbol: '♌', element: 'Огонь', quality: 'Фиксированный' },
+  { name: 'Дева', symbol: '♍', element: 'Земля', quality: 'Мутабельный' },
+  { name: 'Весы', symbol: '♎', element: 'Воздух', quality: 'Кардинальный' },
+  { name: 'Скорпион', symbol: '♏', element: 'Вода', quality: 'Фиксированный' },
+  { name: 'Стрелец', symbol: '♐', element: 'Огонь', quality: 'Мутабельный' },
+  { name: 'Козерог', symbol: '♑', element: 'Земля', quality: 'Кардинальный' },
+  { name: 'Водолей', symbol: '♒', element: 'Воздух', quality: 'Фиксированный' },
+  { name: 'Рыбы', symbol: '♓', element: 'Вода', quality: 'Мутабельный' }
+];
+
+const planets = [
+  { name: 'Солнце', symbol: '☉', color: '#d4af37', period: 365.25, base: 280 },
+  { name: 'Луна', symbol: '☽', color: '#c77dff', period: 27.3, base: 0 },
+  { name: 'Меркурий', symbol: '☿', color: '#e6e0f0', period: 88, base: 45 },
+  { name: 'Венера', symbol: '♀', color: '#ff9ecd', period: 225, base: 120 },
+  { name: 'Марс', symbol: '♂', color: '#ff6b6b', period: 687, base: 200 },
+  { name: 'Юпитер', symbol: '♃', color: '#9d4edd', period: 4333, base: 75 },
+  { name: 'Сатурн', symbol: '♄', color: '#8b7355', period: 10759, base: 150 },
+  { name: 'Уран', symbol: '♅', color: '#00d4ff', period: 30687, base: 225 },
+  { name: 'Нептун', symbol: '♆', color: '#4a9eff', period: 60190, base: 300 },
+  { name: 'Плутон', symbol: '♇', color: '#8b0000', period: 90560, base: 15 }
+];
+
+function calculateNatal(){
+  const dateStr = document.getElementById('birthDate').value;
+  const timeStr = document.getElementById('birthTime').value;
+  const cityName = cityInput.value.trim();
+  
+  if(!dateStr || !timeStr){
+    alert('Пожалуйста, заполните дату и время рождения');
+    return;
+  }
+  
+  const city = selectedCity || citiesDB.find(c => c.name.toLowerCase() === cityName.toLowerCase());
+  
+  if(!city){
+    alert('Пожалуйста, выберите город из списка. Начните вводить название и выберите подходящий вариант.');
+    return;
+  }
+  
+  const date = new Date(dateStr + 'T' + timeStr);
+  const dayOfYear = Math.floor((date - new Date(date.getFullYear(), 0, 0)) / 86400000);
+  const hourDecimal = date.getHours() + date.getMinutes() / 60;
+  
+  const planetPositions = planets.map((planet) => {
+    const speed = 360 / planet.period;
+    const daysSinceEpoch = (date - new Date(2000, 0, 1, 12, 0, 0)) / 86400000;
+    let angle = (planet.base + speed * daysSinceEpoch) % 360;
+    if(angle < 0) angle += 360;
+    angle = (angle + hourDecimal * (planet.name === 'Луна' ? 13.2 : 1)) % 360;
+    
+    const signIdx = Math.floor(angle / 30);
+    const degree = Math.floor(angle % 30);
+    const minute = Math.floor((angle % 1) * 60);
+    
+    return { ...planet, sign: zodiacSigns[signIdx], degree, minute, angle, signIdx };
+  });
+  
+  const siderealTime = (dayOfYear * 0.9856 + hourDecimal * 1.0027 + city.lng / 15) % 24;
+  const ascAngle = (siderealTime * 15 + city.lat * 0.3 + hourDecimal * 2) % 360;
+  const ascSign = zodiacSigns[Math.floor(ascAngle / 30) % 12];
+  const mcAngle = (ascAngle + 90) % 360;
+  const mcSign = zodiacSigns[Math.floor(mcAngle / 30) % 12];
+  
+  const houses = [];
+  for(let i = 0; i < 12; i++){
+    const houseAngle = (ascAngle + i * 30) % 360;
+    houses.push({ sign: zodiacSigns[Math.floor(houseAngle / 30) % 12], angle: houseAngle, number: i + 1 });
+  }
+  
+  const aspects = calculateAspects(planetPositions);
+  renderNatalChart(planetPositions, ascSign, mcSign, houses, aspects, date, city);
+}
+
+function calculateAspects(planetPositions){
+  const aspects = [];
+  const aspectTypes = [
+    { name: 'Соединение', angle: 0, orb: 8, color: '#d4af37', nature: 'напряжённо-гармоничный' },
+    { name: 'Оппозиция', angle: 180, orb: 8, color: '#ff6b6b', nature: 'напряжённый' },
+    { name: 'Трин', angle: 120, orb: 7, color: '#4ade80', nature: 'гармоничный' },
+    { name: 'Квадрат', angle: 90, orb: 7, color: '#ef4444', nature: 'напряжённый' },
+    { name: 'Секстиль', angle: 60, orb: 5, color: '#60a5fa', nature: 'гармоничный' }
+  ];
+  
+  for(let i = 0; i < planetPositions.length; i++){
+    for(let j = i + 1; j < planetPositions.length; j++){
+      let diff = Math.abs(planetPositions[i].angle - planetPositions[j].angle);
+      if(diff > 180) diff = 360 - diff;
+      
+      for(const aspect of aspectTypes){
+        if(Math.abs(diff - aspect.angle) <= aspect.orb){
+          aspects.push({ planet1: planetPositions[i], planet2: planetPositions[j], type: aspect, exact: Math.abs(diff - aspect.angle) });
+          break;
+        }
+      }
+    }
+  }
+  return aspects;
+}
+
+function renderNatalChart(planetPositions, ascSign, mcSign, houses, aspects, date, city){
+  const container = document.getElementById('natalResult');
+  const wheel = document.getElementById('chartWheel');
+  const list = document.getElementById('planetList');
+  const interpBlocks = document.getElementById('interpretationBlocks');
+  
+  const cx = 240, cy = 240, rOuter = 230, rZodiac = 200, rInner = 170, rPlanets = 140, rAspects = 110;
+  
+  let svgContent = `<svg viewBox="0 0 480 480">
+    <defs><radialGradient id="chartGrad"><stop offset="0%" stop-color="#1a0a2e"/><stop offset="100%" stop-color="#0a0118"/></radialGradient></defs>
+    <circle cx="${cx}" cy="${cy}" r="${rOuter}" fill="url(#chartGrad)" stroke="#d4af37" stroke-width="1"/>
+    <circle cx="${cx}" cy="${cy}" r="${rZodiac}" fill="none" stroke="#d4af37" stroke-width=".5" opacity=".6"/>
+    <circle cx="${cx}" cy="${cy}" r="${rInner}" fill="none" stroke="#9d4edd" stroke-width=".5" opacity=".5"/>
+    <circle cx="${cx}" cy="${cy}" r="${rAspects}" fill="none" stroke="#d4af37" stroke-width=".3" opacity=".3"/>`;
+  
+  for(let i = 0; i < 12; i++){
+    const angle = (i * 30 - 90) * Math.PI / 180;
+    const x1 = cx + Math.cos(angle) * rInner;
+    const y1 = cy + Math.sin(angle) * rInner;
+    const x2 = cx + Math.cos(angle) * rZodiac;
+    const y2 = cy + Math.sin(angle) * rZodiac;
+    svgContent += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#d4af37" stroke-width=".5" opacity=".6"/>`;
+    
+    const midAngle = ((i * 30 + 15) - 90) * Math.PI / 180;
+    const symX = cx + Math.cos(midAngle) * (rZodiac - 15);
+    const symY = cy + Math.sin(midAngle) * (rZodiac - 15);
+    svgContent += `<text x="${symX}" y="${symY}" fill="#d4af37" font-size="16" text-anchor="middle" dominant-baseline="middle" opacity=".8">${zodiacSigns[i].symbol}</text>`;
+  }
+  
+  for(let i = 0; i < 12; i++){
+    const angle = (houses[i].angle - 90) * Math.PI / 180;
+    const x1 = cx + Math.cos(angle) * rAspects;
+    const y1 = cy + Math.sin(angle) * rAspects;
+    const x2 = cx + Math.cos(angle) * rInner;
+    const y2 = cy + Math.sin(angle) * rInner;
+    const isMain = i === 0 || i === 3 || i === 6 || i === 9;
+    svgContent += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${isMain ? '#d4af37' : '#9d4edd'}" stroke-width="${isMain ? '.8' : '.3'}" opacity=".5"/>`;
+    
+    const nextAngle = (houses[(i + 1) % 12].angle - 90) * Math.PI / 180;
+    const midAngle = ((houses[i].angle + houses[(i + 1) % 12].angle) / 2 - 90) * Math.PI / 180;
+    const numX = cx + Math.cos(midAngle) * (rAspects - 15);
+    const numY = cy + Math.sin(midAngle) * (rAspects - 15);
+    svgContent += `<text x="${numX}" y="${numY}" fill="#9d4edd" font-size="10" text-anchor="middle" dominant-baseline="middle" opacity=".6">${i + 1}</text>`;
+  }
+  
+  aspects.forEach(aspect => {
+    const a1 = (aspect.planet1.angle - 90) * Math.PI / 180;
+    const a2 = (aspect.planet2.angle - 90) * Math.PI / 180;
+    const x1 = cx + Math.cos(a1) * rAspects;
+    const y1 = cy + Math.sin(a1) * rAspects;
+    const x2 = cx + Math.cos(a2) * rAspects;
+    const y2 = cy + Math.sin(a2) * rAspects;
+    svgContent += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${aspect.type.color}" stroke-width=".5" opacity=".4"/>`;
+  });
+  
+  planetPositions.forEach(planet => {
+    const angle = (planet.angle - 90) * Math.PI / 180;
+    const px = cx + Math.cos(angle) * rPlanets;
+    const py = cy + Math.sin(angle) * rPlanets;
+    svgContent += `
+      <circle cx="${px}" cy="${py}" r="14" fill="${planet.color}" opacity=".15"/>
+      <circle cx="${px}" cy="${py}" r="14" fill="none" stroke="${planet.color}" stroke-width=".8" opacity=".7"/>
+      <text x="${px}" y="${py + 1}" fill="${planet.color}" font-size="16" text-anchor="middle" dominant-baseline="middle">${planet.symbol}</text>
+    `;
+  });
+  
+  svgContent += `</svg>`;
+  wheel.innerHTML = svgContent;
+  
+  const sunSign = planetPositions[0].sign;
+  const moonSign = planetPositions[1].sign;
+  document.getElementById('natalTitle').textContent = `${sunSign.symbol} ${sunSign.name} · ${moonSign.symbol} ${moonSign.name}`;
+  document.getElementById('natalSubtitle').textContent = `${city.name} · ${date.toLocaleDateString('ru-RU')} · Асцендент в ${ascSign.name} ${ascSign.symbol}`;
+  
+  list.innerHTML = planetPositions.map(p => `
+    <li class="planet-item">
+      <div class="planet-symbol" style="color:${p.color};border-color:${p.color}40">${p.symbol}</div>
+      <span class="planet-name">${p.name}</span>
+      <span class="planet-position">${p.sign.symbol} ${p.sign.name} ${p.degree}°${p.minute.toString().padStart(2,'0')}′</span>
+    </li>
+  `).join('');
+  
+  interpBlocks.innerHTML = generateInterpretations(planetPositions, ascSign, mcSign, aspects);
+  
+  container.classList.add('visible');
+  setTimeout(() => container.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+}
+
+function generateInterpretations(planetPositions, ascSign, mcSign, aspects){
+  const sun = planetPositions[0];
+  const moon = planetPositions[1];
+  const mercury = planetPositions[2];
+  const venus = planetPositions[3];
+  const mars = planetPositions[4];
+  const jupiter = planetPositions[5];
+  const saturn = planetPositions[6];
+  const uranus = planetPositions[7];
+  const neptune = planetPositions[8];
+  const pluto = planetPositions[9];
+  
+  const blocks = [
+    { icon: '☉', title: 'Ваша личность и сущность', subtitle: `Солнце в ${sun.sign.name} · Асцендент в ${ascSign.name}`, text: getPersonalityReading(sun, ascSign) },
+    { icon: '☽', title: 'Эмоциональный мир и душа', subtitle: `Луна в ${moon.sign.name}`, text: getEmotionalReading(moon) },
+    { icon: '☿', title: 'Мышление и общение', subtitle: `Меркурий в ${mercury.sign.name}`, text: getMindReading(mercury) },
+    { icon: '♀', title: 'Любовь, красота и ценности', subtitle: `Венера в ${venus.sign.name}`, text: getLoveReading(venus) },
+    { icon: '♂', title: 'Действия, энергия и мотивация', subtitle: `Марс в ${mars.sign.name}`, text: getActionReading(mars) },
+    { icon: '♃', title: 'Рост, удача и расширение', subtitle: `Юпитер в ${jupiter.sign.name}`, text: getGrowthReading(jupiter) },
+    { icon: '♄', title: 'Уроки, ответственность и зрелость', subtitle: `Сатурн в ${saturn.sign.name}`, text: getSaturnReading(saturn) },
+    { icon: '♅', title: 'Творчество, свобода и индивидуальность', subtitle: `Уран в ${uranus.sign.name}`, text: getUranusReading(uranus) },
+    { icon: '♆', title: 'Духовность, мечты и вдохновение', subtitle: `Нептун в ${neptune.sign.name}`, text: getNeptuneReading(neptune) },
+    { icon: '♇', title: 'Глубинные трансформации и сила', subtitle: `Плутон в ${pluto.sign.name}`, text: getPlutoReading(pluto) },
+    { icon: '◆', title: 'Карьера и призвание', subtitle: `Середина Неба (MC) в ${mcSign.name}`, text: getCareerReading(mcSign) }
+  ];
+  
+  if(aspects.length > 0){
+    blocks.push({ icon: '✦', title: 'Ключевые аспекты вашей карты', subtitle: 'Взаимодействия планет', text: getAspectsReading(aspects.slice(0, 4)) });
+  }
+  
+  return blocks.map(b => `
+    <div class="interp-block">
+      <h4><span class="block-icon">${b.icon}</span>${b.title}</h4>
+      <div class="block-subtitle">${b.subtitle}</div>
+      <p>${b.text}</p>
+    </div>
+  `).join('');
+}
+
+function getPersonalityReading(sun, asc){
+  const readings = {
+    'Овен': 'Вы — прирождённый лидер с пылким характером и жаждой новых начинаний. Ваша энергия заразительна, а решительность вдохновляет окружающих. Вам важно учиться терпению и не сжигать мосты в порыве энтузиазма.',
+    'Телец': 'Вы цените стабильность, красоту и чувственные удовольствия. Ваша сила — в упорстве и надёжности. Вы умеете создавать материальное изобилие и хранить верность тому, что любите. Ваш вызов — не застревать в зоне комфорта.',
+    'Близнецы': 'Ваш ум — ваш главный инструмент. Любознательность, лёгкость в общении и способность видеть разные стороны делают вас прекрасным коммуникатором. Вам важно учиться глубине и доводить начатое до конца.',
+    'Рак': 'Вы обладаете глубокой интуицией и сильной связью с семьёй и корнями. Ваша эмпатия — дар, но важно учиться не поглощать чужие эмоции. Дом для вас — крепость и место силы.',
+    'Лев': 'Вы пришли в этот мир, чтобы сиять. Творчество, щедрость и природная харизма — ваши козыри. Вам важно научиться делить сцену с другими и находить подлинное признание.',
+    'Дева': 'Ваш аналитический ум и внимание к деталям помогают вам доводить всё до совершенства. Вы — мастер порядка и служения. Ваш вызов — не утонуть в критике и позволить себе быть «достаточно хорошим».',
+    'Весы': 'Вы — дипломат и эстет. Гармония, справедливость и красота — ваши главные ценности. Вы умеете видеть обе стороны медали. Ваш урок — научиться принимать решения, даже если они кому-то не понравятся.',
+    'Скорпион': 'Вы обладаете магнетической глубиной и способностью видеть суть вещей. Трансформация — ваша стихия. Вы не боитесь темных сторон жизни и умеете переплавлять боль в силу.',
+    'Стрелец': 'Вы — искатель истины и философ по натуре. Оптимизм, широта взглядов и жажда приключений делают вас вдохновляющим спутником. Вам важно учиться фокусу и не разбрасываться на слишком много идей.',
+    'Козерог': 'Вы — архитектор собственной жизни. Амбиции, дисциплина и зрелость — ваши сильные стороны. Вы умеете строить долгосрочные проекты и достигать вершин. Ваш урок — не забывать о радости.',
+    'Водолей': 'Вы — визионер и бунтарь с большим сердцем. Оригинальность, независимость мышления и забота о коллективе — ваши козыри. Вам важно учиться близости и не прятаться за интеллектом от чувств.',
+    'Рыбы': 'Вы обладаете тонкой душевной организацией и глубокой интуицией. Сострадание, творчество и способность чувствовать невидимое — ваши дары. Ваш вызов — устанавливать границы и не растворяться в других.'
+  };
+  const ascReadings = {
+    'Овен': 'Асцендент в Овне даёт вам смелое, открытое первое впечатление. Люди видят в вас лидера и первопроходца.',
+    'Телец': 'Асцендент в Тельце придаёт вам спокойную, надёжную ауру. Вы производите впечатление человека, на которого можно положиться.',
+    'Близнецы': 'Асцендент в Близнецах делает вас обаятельным собеседником. Вы кажетесь молодым душой и открытым новому.',
+    'Рак': 'Асцендент в Раке даёт вам тёплую, заботливую ауру. Люди чувствуют в вас душу и интуитивно тянутся за утешением.',
+    'Лев': 'Асцендент во Льве наделяет вас яркой харизмой. Вы входите в комнату — и все это замечают.',
+    'Дева': 'Асцендент в Деве придаёт вам аккуратный, собранный вид. Люди видят в вас человека порядка и интеллекта.',
+    'Весы': 'Асцендент в Весах даёт вам утончённую, дипломатичную ауру. Вы производите впечатление гармоничного человека.',
+    'Скорпион': 'Асцендент в Скорпионе наделяет вас магнетическим, загадочным обаянием. Люди чувствуют вашу глубину.',
+    'Стрелец': 'Асцендент в Стрельце делает вас открытым, оптимистичным и вдохновляющим. Вы излучаете жажду жизни.',
+    'Козерог': 'Асцендент в Козероге придаёт вам солидный, зрелый вид. Люди видят в вас ответственного и надёжного человека.',
+    'Водолей': 'Асцендент в Водолее делает вас необычным, оригинальным. Вы производите впечатление человека из будущего.',
+    'Рыбы': 'Асцендент в Рыбах даёт вам мягкую, мечтательную ауру. Люди чувствуют в вас тонкую, творческую натуру.'
+  };
+  return `${readings[sun.sign.name]} ${ascReadings[asc.name]}`;
+}
+
+function getEmotionalReading(moon){
+  const readings = {
+    'Овен': 'Ваши эмоции вспыхивают быстро и ярко, но так же быстро проходят. Вам нужна активность для эмоциональной разрядки. Вы чувствуете себя в безопасности, когда можете действовать самостоятельно.',
+    'Телец': 'Вам важна эмоциональная стабильность и чувственный комфорт. Вы успокаиваетесь через приятные ощущения: вкусную еду, прикосновения, красивое окружение. Ваша эмоциональная сила — в терпении.',
+    'Близнецы': 'Вы перерабатываете эмоции через слова и общение. Вам нужно проговаривать чувства, чтобы их понять. Ваша эмоциональная потребность — в интеллектуальном стимулировании.',
+    'Рак': 'Вы чувствуете всё очень глубоко, как губка впитывая настроения окружающих. Дом и семья — ваш эмоциональный якорь. Вам важно иметь своё безопасное пространство для восстановления.',
+    'Лев': 'Вам нужно эмоциональное признание и тепло. Вы расцветаете, когда чувствуете себя особенным и любимым. Творческое самовыражение — ключ к вашему эмоциональному благополучию.',
+    'Дева': 'Вы перерабатываете эмоции через анализ и порядок. Вам важно чувствовать, что всё под контролем и имеет смысл. Забота о близких — ваш способ выражать чувства.',
+    'Весы': 'Вам нужна гармония в отношениях для эмоционального благополучия. Конфликты выбивают вас из равновесия. Вы чувствуете себя лучше всего, когда вокруг красота и мир.',
+    'Скорпион': 'Ваши эмоции — это океан, полный глубин и течений. Вы чувствуете всё очень интенсивно и не боитесь темных сторон жизни. Доверие — ваш главный эмоциональный вызов.',
+    'Стрелец': 'Вам нужна свобода и смысл для эмоционального благополучия. Вы черпаете силы в философии, путешествиях и новых идеях. Оптимизм — ваша естественная защита.',
+    'Козерог': 'Вы сдержанны в выражении чувств, но переживаете их глубоко. Вам важна эмоциональная зрелость и надёжность. Вы чувствуете себя в безопасности, когда контролируете свою жизнь.',
+    'Водолей': 'Вам нужна эмоциональная свобода и интеллектуальная связь. Вы перерабатываете чувства через понимание и дистанцию. Дружба для вас часто важнее романтических отношений.',
+    'Рыбы': 'Вы обладаете огромной эмоциональной чувствительностью и эмпатией. Вам важно иметь время для уединения и творчества. Ваши сны — важный источник эмоциональной информации.'
+  };
+  return readings[moon.sign.name];
+}
+
+function getMindReading(mercury){
+  const readings = {
+    'Овен': 'Ваш ум работает быстро и прямолинейно. Вы схватываете на лету и говорите то, что думаете. Вам важно учиться слушать и не принимать поспешных решений.',
+    'Телец': 'Вы мыслите практично и основательно. Ваши идеи зрелые, проверенные временем. Вы не торопитесь с выводами, но если уж приняли решение — оно твёрдое.',
+    'Близнецы': 'Ваш ум — это фейерверк идей. Вы блестящий коммуникатор, умеете связывать разные области знания. Вам важно учиться глубине и фокусу.',
+    'Рак': 'Вы мыслите через чувства и интуицию. Ваша память избирательна, но эмоционально окрашена. Вы отлично понимаете мотивы других людей.',
+    'Лев': 'Ваш ум творческий и драматичный. Вы умеете подавать идеи ярко и убедительно. Вам важно учиться слышать других.',
+    'Дева': 'У вас аналитический, точный ум. Вы замечаете детали, которые другие пропускают. Ваша сила — в систематизации информации.',
+    'Весы': 'Вы мыслите взвешенно, видя все стороны вопроса. Вы природный дипломат и посредник. Вам важно учиться принимать решения.',
+    'Скорпион': 'Ваш ум проникает в самую суть вещей. Вы видите то, что скрыто, и не боитесь сложных тем. Исследовательский дух — ваша сила.',
+    'Стрелец': 'Ваш ум устремлён к большим идеям и философским вопросам. Вы мыслите масштабно и вдохновляюще. Вам важно учиться вниманию к деталям.',
+    'Козерог': 'Вы мыслите структурно и стратегически. Ваши идеи практичны и рассчитаны на долгий срок. Вы умеете видеть систему в целом.',
+    'Водолей': 'Ваш ум — оригинальный и нестандартный. Вы видите будущее и мыслите категориями, опережающими время. Ваши идеи могут шокировать, но они меняют мир.',
+    'Рыбы': 'Ваш ум работает через образы, интуицию и метафоры. Вы понимаете то, что нельзя выразить словами. Творчество — ваш естественный канал мышления.'
+  };
+  return readings[mercury.sign.name];
+}
+
+function getLoveReading(venus){
+  const readings = {
+    'Овен': 'В любви вы страстны, прямы и инициативны. Вам нравится погоня и яркие эмоции. Ваш вызов — учиться терпению и глубине чувств.',
+    'Телец': 'Вы цените в отношениях стабильность, чувственность и верность. Вы щедры и чувственны. Для вас любовь — это искусство, которое требует времени и заботы.',
+    'Близнецы': 'Вам нужен умный, интересный партнёр, с которым можно говорить обо всём. Вы цените лёгкость и интеллектуальную связь. Рутина — ваш главный враг в любви.',
+    'Рак': 'Вы любите глубоко и преданно. Для вас отношения — это создание общего дома и эмоционального убежища. Вы очень заботливы, но можете быть ранимы.',
+    'Лев': 'Вы любите ярко и щедро. Вам нужно чувствовать себя особенным для партнёра. Романтика, внимание и восхищение — ваш эмоциональный язык любви.',
+    'Дева': 'Вы проявляете любовь через заботу и внимание к деталям. Вы не слишком склонны к громким декларациям, но ваши действия говорят громче слов.',
+    'Весы': 'Для вас любовь — это искусство гармонии. Вы цените красоту, романтику и равноправие. Вам важно учиться видеть реального человека.',
+    'Скорпион': 'Вы любите глубоко, страстно и всецело. Для вас любовь — это трансформация. Вы не знаете поверхностных чувств.',
+    'Стрелец': 'Вам нужен партнёр-соратник, с которым можно делить приключения. Вы цените свободу и честность. Рутина и собственничество — ваши главные враги в любви.',
+    'Козерог': 'Вы подходите к любви серьёзно и ответственно. Вам важна надёжность и долгосрочные перспективы. Вы не торопитесь открываться, но если полюбили — то навсегда.',
+    'Водолей': 'Вам нужен партнёр-друг, с которым можно быть собой. Вы цените свободу, оригинальность и интеллектуальную связь.',
+    'Рыбы': 'Вы любите романтично, мечтательно и всепрощающе. Вы способны видеть в партнёре лучшее и вдохновлять его. Ваш вызов — устанавливать границы.'
+  };
+  return readings[venus.sign.name];
+}
+
+function getActionReading(mars){
+  const readings = {
+    'Овен': 'Вы действуете быстро, решительно и прямолинейно. Ваша энергия — как пламя: яркая и заражающая. Вам важно учиться направлять её конструктивно.',
+    'Телец': 'Вы действуете медленно, но верно. Ваша сила — в упорстве и выносливости. Если вы взялись за дело — вы доведёте его до конца.',
+    'Близнецы': 'Вы действуете через слова и идеи. Ваша энергия направлена на общение, обучение, обмен информацией.',
+    'Рак': 'Вы действуете ради тех, кого любите. Ваша мотивация — эмоциональная. Вы защищаете близких и создаёте безопасное пространство.',
+    'Лев': 'Вы действуете ярко, творчески и с размахом. Вам важно, чтобы ваши действия были замечены и оценены. Вы прирождённый лидер.',
+    'Дева': 'Вы действуете методично и эффективно. Ваша сила — в деталях и качестве. Вы не торопитесь, но делаете всё основательно.',
+    'Весы': 'Вы действуете дипломатично и взвешенно. Вы предпочитаете сотрудничество конфронтации. Вам важно учиться отстаивать свои интересы.',
+    'Скорпион': 'Вы действуете интенсивно, стратегично и с полной отдачей. Ваша энергия — как вулкан: спокойная снаружи, но мощная внутри.',
+    'Стрелец': 'Вы действуете с энтузиазмом и размахом. Вам нужны большие цели и свобода действий. Вы вдохновляете других своим оптимизмом.',
+    'Козерог': 'Вы действуете дисциплинированно и стратегически. Ваша сила — в долгосрочном планировании и упорстве. Вы способны достигать самых амбициозных целей.',
+    'Водолей': 'Вы действуете оригинально и независимо. Вам важно, чтобы ваши действия имели смысл и служили большему благу.',
+    'Рыбы': 'Вы действуете через интуицию и вдохновение. Ваша энергия мягкая, но проникающая. Вы лучше всего действуете, когда следуете за своим внутренним течением.'
+  };
+  return readings[mars.sign.name];
+}
+
+function getGrowthReading(jupiter){
+  const readings = {
+    'Овен': 'Ваш рост происходит через инициативу и смелые начинания. Удача приходит к вам, когда вы действуете первыми.',
+    'Телец': 'Ваш рост связан с материальным изобилием и чувственными удовольствиями. Вы умеете приумножать ресурсы.',
+    'Близнецы': 'Ваш рост происходит через обучение, общение и обмен идеями. Вы расширяетесь через знания.',
+    'Рак': 'Ваш рост связан с семьёй, домом и эмоциональными корнями. Вы расширяетесь через заботу о других.',
+    'Лев': 'Ваш рост происходит через творчество и самовыражение. Вы расширяетесь, вдохновляя других.',
+    'Дева': 'Ваш рост связан с улучшением себя и мира вокруг. Вы расширяетесь через служение и мастерство.',
+    'Весы': 'Ваш рост происходит через отношения и партнёрства. Вы расширяетесь через сотрудничество.',
+    'Скорпион': 'Ваш рост связан с глубокими трансформациями. Вы расширяетесь через исследование тайн жизни.',
+    'Стрелец': 'Это положение Юпитера особенно сильно — вы природный счастливчик. Ваш рост происходит через путешествия, философию и расширение горизонтов.',
+    'Козерог': 'Ваш рост происходит через дисциплину и долгосрочные цели. Вы расширяетесь медленно, но основательно.',
+    'Водолей': 'Ваш рост связан с оригинальностью и служением коллективу. Вы расширяетесь через инновации.',
+    'Рыбы': 'Ваш рост происходит через духовность, творчество и сострадание. Вы расширяетесь через связь с чем-то большим.'
+  };
+  return readings[jupiter.sign.name];
+}
+
+function getSaturnReading(saturn){
+  const readings = {
+    'Овен': 'Ваш урок — учиться терпению и здоровой самодисциплине. Зрелость приходит, когда вы учитесь направлять энергию конструктивно.',
+    'Телец': 'Ваш урок — строить здоровые отношения с материальным миром. Зрелость приходит через внутреннюю безопасность.',
+    'Близнецы': 'Ваш урок — учиться глубине мышления и ответственности за слова. Зрелость приходит, когда вы начинаете ценить качество.',
+    'Рак': 'Ваш урок — строить здоровые эмоциональные границы и независимость. Зрелость приходит, когда вы становитесь опорой для себя.',
+    'Лев': 'Ваш урок — учиться здоровой самооценке и творческой дисциплине. Зрелость приходит через подлинное самовыражение.',
+    'Дева': 'Ваш урок — учиться принимать себя и мир такими, какие они есть. Зрелость приходит через сострадание к себе.',
+    'Весы': 'Ваш урок — учиться принимать решения и брать ответственность за отношения. Зрелость приходит через здоровые границы.',
+    'Скорпион': 'Ваш урок — учиться доверию и отпусканию контроля. Зрелость приходит через принятие своей силы и слабости.',
+    'Стрелец': 'Ваш урок — учиться ответственности за свои убеждения и обещания. Зрелость приходит через воплощение идей в реальность.',
+    'Козерог': 'Это сильное положение Сатурна. Вы от природы дисциплинированны и ответственны. Ваш урок — не становиться слишком жёстким.',
+    'Водолей': 'Ваш урок — учиться ответственности перед коллективом и здоровой независимости. Зрелость приходит через служение большему благу.',
+    'Рыбы': 'Ваш урок — учиться устанавливать границы и не растворяться в других. Зрелость приходит через духовную дисциплину.'
+  };
+  return readings[saturn.sign.name];
+}
+
+function getUranusReading(uranus){
+  const readings = {
+    'Овен': 'Ваша индивидуальность проявляется через смелость и независимость. Вы — пионер в том, что делаете.',
+    'Телец': 'Ваша оригинальность проявляется в необычном отношении к материальному. Вы можете резко менять финансовые стратегии.',
+    'Близнецы': 'Ваш ум работает нестандартно. Вы генерируете оригинальные идеи и видите связи, которые другие не замечают.',
+    'Рак': 'Ваша индивидуальность проявляется в необычном подходе к семье и корням. Вы создаёте новые семейные традиции.',
+    'Лев': 'Ваша оригинальность проявляется в творчестве. Вы не боитесь быть странным и шокировать.',
+    'Дева': 'Ваша оригинальность проявляется в нестандартных решениях и методах. Вы видите новые способы улучшения систем.',
+    'Весы': 'Ваша индивидуальность проявляется в нестандартных отношениях. Вы создаёте свои модели партнёрства.',
+    'Скорпион': 'Ваша оригинальность проявляется в глубинных трансформациях. Вы не боитесь радикальных изменений.',
+    'Стрелец': 'Ваша индивидуальность проявляется в философских и духовных поисках. Вы ищете нестандартные пути к истине.',
+    'Козерог': 'Ваша оригинальность проявляется в структурных инновациях. Вы меняете системы изнутри.',
+    'Водолей': 'Это сильное положение Урана. Вы — прирождённый реформатор и визионер.',
+    'Рыбы': 'Ваша оригинальность проявляется в духовных и творческих поисках. Вы видите невидимое.'
+  };
+  return readings[uranus.sign.name];
+}
+
+function getNeptuneReading(neptune){
+  const readings = {
+    'Овен': 'Ваше вдохновение приходит через действие и инициативу. Вы мечтаете о подвигах и идеалах.',
+    'Телец': 'Ваше вдохновение связано с красотой, искусством и чувственными удовольствиями.',
+    'Близнецы': 'Ваше вдохновение приходит через слова, идеи и общение. Вы мечтаете о мире понимания.',
+    'Рак': 'Ваше вдохновение связано с семьёй, корнями и эмоциональными связями.',
+    'Лев': 'Ваше вдохновение — творческое и драматичное. Вы мечтаете о мире, где красота спасает души.',
+    'Дева': 'Ваше вдохновение связано со служением и исцелением. Вы мечтаете о мире, где всё гармонично.',
+    'Весы': 'Ваше вдохновение — романтическое и идеалистичное. Вы мечтаете о мире гармонии.',
+    'Скорпион': 'Ваше вдохновение — мистическое и трансформирующее. Вы чувствуете невидимые миры.',
+    'Стрелец': 'Ваше вдохновение — философское и духовное. Вы мечтаете о мире, где все ищут истину.',
+    'Козерог': 'Ваше вдохновение — структурное и амбициозное. Вы мечтаете о мире, где духовность воплощается в форме.',
+    'Водолей': 'Ваше вдохновение — утопическое и коллективное. Вы мечтаете о мире, где все свободны.',
+    'Рыбы': 'Это сильное положение Нептуна. Вы — прирождённый мистик и мечтатель. Ваше вдохновение океаническое.'
+  };
+  return readings[neptune.sign.name];
+}
+
+function getPlutoReading(pluto){
+  const readings = {
+    'Овен': 'Ваша трансформирующая сила — в инициативе и смелости. Вы способны разрушать старое и создавать новое.',
+    'Телец': 'Ваша трансформирующая сила — в отношениях с материальным миром. Вы способны полностью перестраивать свои ценности.',
+    'Близнецы': 'Ваша трансформирующая сила — в словах и идеях. Вы способны менять сознание через коммуникацию.',
+    'Рак': 'Ваша трансформирующая сила — в эмоциях и семейных связях. Вы способны исцелять родовые травмы.',
+    'Лев': 'Ваша трансформирующая сила — в творчестве и самовыражении. Вы способны полностью перерождать свою личность.',
+    'Дева': 'Ваша трансформирующая сила — в служении и исцелении. Вы способны перестраивать системы.',
+    'Весы': 'Ваша трансформирующая сила — в отношениях. Вы способны полностью перестраивать партнёрства.',
+    'Скорпион': 'Это сильное положение Плутона. Вы — прирождённый трансформатор. Ваша сила — в способности умирать и возрождаться.',
+    'Стрелец': 'Ваша трансформирующая сила — в убеждениях и философии. Вы способны менять мировоззрение целых групп.',
+    'Козерог': 'Ваша трансформирующая сила — в структурах и системах. Вы способны перестраивать общество.',
+    'Водолей': 'Ваша трансформирующая сила — в коллективном сознании. Вы способны менять эпохи.',
+    'Рыбы': 'Ваша трансформирующая сила — в духовности и сострадании. Вы способны исцелять на глубинном уровне.'
+  };
+  return readings[pluto.sign.name];
+}
+
+function getCareerReading(mcSign){
+  const readings = {
+    'Овен': 'Ваше призвание — быть лидером, пионером, инициатором. Вам подходят профессии, где нужна смелость: предприниматель, военный, спортсмен, хирург.',
+    'Телец': 'Ваше призвание — создавать материальные ценности и красоту. Вам подходят профессии в сфере финансов, искусства, кулинарии, архитектуры.',
+    'Близнецы': 'Ваше призвание — общаться, обучать, писать. Вам подходят профессии журналиста, учителя, писателя, маркетолога.',
+    'Рак': 'Ваше призвание — заботиться, создавать дом, питать. Вам подходят профессии в сфере недвижимости, психологии, медицины.',
+    'Лев': 'Ваше призвание — сиять, вдохновлять, вести. Вам подходят профессии актёра, режиссёра, руководителя, дизайнера.',
+    'Дева': 'Ваше призвание — анализировать, улучшать, служить. Вам подходят профессии врача, аналитика, редактора, бухгалтера.',
+    'Весы': 'Ваше призвание — гармонизировать, посредничать, создавать красоту. Вам подходят профессии юриста, дипломата, дизайнера.',
+    'Скорпион': 'Ваше призвание — трансформировать, исследовать, исцелять. Вам подходят профессии психолога, следователя, хирурга, исследователя.',
+    'Стрелец': 'Ваше призвание — учить, путешествовать, вдохновлять. Вам подходят профессии преподавателя, журналиста-международника, гида.',
+    'Козерог': 'Ваше призвание — строить, управлять, достигать. Вам подходят профессии руководителя, администратора, архитектора, политика.',
+    'Водолей': 'Ваше призвание — реформировать, изобретать, служить коллективу. Вам подходят профессии учёного, IT-специалиста, общественного деятеля.',
+    'Рыбы': 'Ваше призвание — исцелять, вдохновлять, служить. Вам подходят профессии художника, музыканта, психолога, врача.'
+  };
+  return readings[mcSign.name];
+}
+
+function getAspectsReading(aspects){
+  if(aspects.length === 0) return 'Ваша карта обладает гармоничной структурой без выраженных напряжённых аспектов.';
+  let text = 'Ваша карта содержит важные взаимодействия между планетами, которые формируют вашу уникальную психологическую структуру:<br><br>';
+  aspects.forEach(aspect => {
+    text += `<strong>${aspect.planet1.name} ${aspect.type.name.toLowerCase()} ${aspect.planet2.name}</strong> — это ${aspect.type.nature} аспект. `;
+    if(aspect.type.name === 'Соединение'){
+      text += `Энергии ${aspect.planet1.name.toLowerCase()} и ${aspect.planet2.name.toLowerCase()} сливаются, усиливая друг друга. Это даёт вам мощный ресурс, но требует осознанного управления.`;
+    } else if(aspect.type.name === 'Трин'){
+      text += `Энергии ${aspect.planet1.name.toLowerCase()} и ${aspect.planet2.name.toLowerCase()} поддерживают друг друга естественно. Это ваш природный талант.`;
+    } else if(aspect.type.name === 'Секстиль'){
+      text += `Энергии ${aspect.planet1.name.toLowerCase()} и ${aspect.planet2.name.toLowerCase()} предлагают возможности для сотрудничества. Это потенциал, раскрывающийся при сознательных усилиях.`;
+    } else if(aspect.type.name === 'Квадрат'){
+      text += `Энергии ${aspect.planet1.name.toLowerCase()} и ${aspect.planet2.name.toLowerCase()} находятся в напряжении. Это источник роста — именно через преодоление этого напряжения вы развиваете силу.`;
+    } else if(aspect.type.name === 'Оппозиция'){
+      text += `Энергии ${aspect.planet1.name.toLowerCase()} и ${aspect.planet2.name.toLowerCase()} противоположны и требуют интеграции. Это урок баланса.`;
+    }
+    text += '<br><br>';
+  });
+  return text;
+}
+
+function generateHoroscope(){
+  const dateStr = document.getElementById('horoDate').value;
+  const name = document.getElementById('horoName').value || 'Дорогой путник';
+  
+  if(!dateStr){
+    alert('Пожалуйста, введите дату рождения');
+    return;
+  }
+  
+  const date = new Date(dateStr);
+  const month = date.getMonth() + 1;
+  const day = date.getDate();
+  
+  const signRanges = [
+    [1, 20, 9], [2, 19, 10], [3, 21, 0], [4, 20, 1], [5, 21, 2], [6, 21, 3],
+    [7, 23, 4], [8, 23, 5], [9, 23, 6], [10, 23, 7], [11, 22, 8], [12, 22, 9]
+  ];
+  
+  let signIdx = 9;
+  for(let i = 0; i < 12; i++){
+    const [sm, sd, idx] = signRanges[i];
+    const [nm, nd] = signRanges[(i + 1) % 12];
+    if((month === sm && day >= sd) || (month === nm && day < nd)){
+      signIdx = idx;
+      break;
+    }
+  }
+  
+  const sign = zodiacSigns[signIdx];
+  
+  const loveReadings = [
+    'В ближайший месяц ваше сердце откроется для новых, более глубоких переживаний. Если вы в отношениях — ждите обновления чувств. Если в поиске — Вселенная готовит встречу, которая изменит ваше представление о близости.',
+    'Сфера отношений требует вашего внимания. Возможно, назрел важный разговор, который вы откладывали. Не бойтесь уязвимости — именно в ней рождается настоящая связь.',
+    'Венера благосклонна к вам в этом периоде. Ваша привлекательность на пике, а способность чувствовать партнёра обострена. Доверяйте интуиции в сердечных делах.'
+  ];
+  const careerReadings = [
+    'Профессиональная сфера выходит на новый уровень. Ваши идеи, которые казались преждевременными, теперь находят отклик. Не бойтесь предлагать смелые решения — время пришло.',
+    'Финансовый поток усиливается, но требует осознанности. Возможны неожиданные предложения или источники дохода. Будьте открыты, но проверяйте детали.',
+    'Коллеги и руководство замечают ваш вклад. Признание может прийти в неожиданной форме. Сохраняйте скромность, но не преуменьшайте свои заслуги.'
+  ];
+  const spiritReadings = [
+    'Ваша интуиция обострена до предела. Сны становятся пророческими, а случайные мысли — указаниями. Заведите дневник — вы удивитесь, насколько точны ваши внутренние послания.',
+    'Время для духовной практики, которую вы откладывали. Медитация, йога, работа с дыханием — всё это принесёт неожиданные инсайты.',
+    'Вы на пороге важного внутреннего открытия. То, что долго оставалось в тени, выходит на свет. Примите эту трансформацию с благодарностью.'
+  ];
+  const healthReadings = [
+    'Обратите внимание на нервную систему. Прогулки на природе, тёплые ванны и ранний сон станут вашими лучшими лекарствами. Тело просит замедления.',
+    'Энергия высока, но важно не перегореть. Чередуйте активность с отдыхом. Особенно полезно плавание и практики заземления.',
+    'Ваше тело — мудрый союзник. Прислушивайтесь к его сигналам. В этом месяце особенно важны регулярное питание и качественная вода.'
+  ];
+  
+  const seedIdx = (day * 7 + month * 13 + date.getFullYear()) % 3;
+  
+  const result = document.getElementById('horoscopeResult');
+  result.innerHTML = `
+    <h3>✦ ${name} ✦</h3>
+    <div class="horoscope-sign">${sign.symbol} ${sign.name} · Стихия ${sign.element}</div>
+    <div class="horoscope-block">
+      <h4>♡ Любовь и отношения</h4>
+      <p>${loveReadings[seedIdx]}</p>
+    </div>
+    <div class="horoscope-block">
+      <h4>◆ Карьера и финансы</h4>
+      <p>${careerReadings[(seedIdx + 1) % 3]}</p>
+    </div>
+    <div class="horoscope-block">
+      <h4>☽ Духовный путь</h4>
+      <p>${spiritReadings[(seedIdx + 2) % 3]}</p>
+    </div>
+    <div class="horoscope-block">
+      <h4>✿ Здоровье и энергия</h4>
+      <p>${healthReadings[seedIdx]}</p>
+    </div>
+    <div class="horoscope-block">
+      <h4>✦ Ключевое послание месяца</h4>
+      <p style="font-style:italic;color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:1.2rem;text-align:center;line-height:1.8">
+        «Доверяйте процессу. То, что кажется хаосом, на самом деле — переустройство перед новым порядком. Вы именно там, где должны быть.»
+      </p>
+    </div>
+  `;
+  result.classList.add('visible');
+  setTimeout(() => result.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+}
+</script>
+</body>
+</html>
